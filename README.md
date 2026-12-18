@@ -4,6 +4,7 @@ Fonte oficial do roadmap do jogo **Collapse**. A lista é mantida pela equipe (c
 
 - **Painel público:** https://collapsegame.github.io/collapse-roadmap/
 - **Repositório:** https://github.com/collapsegame/collapse-roadmap
+- **Anúncio no Discord:** https://discord.com/channels/1581833116534706229/1582580588815192125/1583620285020643538
 - **Canal no Discord:** https://discord.com/channels/1581833116534706229/1582580588815192125
 
 ![Prévia do painel do Collapse](assets/preview.png)
