@@ -1,0 +1,412 @@
+{
+  "jogo": "Collapse",
+  "atualizado_em": "2026-12-18T19:15:44-03:00",
+  "itens": [
+    {
+      "id": 1,
+      "item": "Ver por que o tiro bate no teto dentro do casarão: no primeiro andar, atirando com ou sem mira, o disparo acerta o teto.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 2,
+      "item": "Início de partida na party: hoje todos precisam chegar perto do barco e apertar E. O certo é o dono da party decidir para onde ir. Quem estiver na base vai junto automaticamente, perto do navio ou não. Na expedição, todos precisam estar perto do navio.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 3,
+      "item": "Poder marcar itens que estão no chão. Hoje só dá para marcar itens que estão dentro de algum lugar.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 4,
+      "item": "Criar uma run de expedição de tutorial, com passo a passo do que o jogador deve fazer: pegar missões, onde colocar cada item, a importância de cada coisa etc.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 5,
+      "item": "Missão do ônibus da Rua 15: rever o tempo entre uma wave de horda e outra. Depois de analisar, aumentar um pouco esse tempo. Também colocar um kit de reparo para o jogador poder consertar o ônibus. No trecho em que os jogadores consertam a ponte com madeiras, permitir que vários façam o reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem só algumas munições; precisa cair todo tipo de munição e de granada, em quantidade abundante. Para subir no ônibus, hoje é preciso apertar E; o certo é apertar espaço e pular normalmente.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 6,
+      "item": "Diminuir a área de dano da granada de fragmentação.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 7,
+      "item": "Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 8,
+      "item": "Colocar dicas nas missões: cada missão tem que informar o nível de dificuldade e dar dicas de como concluir da melhor forma.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 9,
+      "item": "Informar o tipo de munição de cada arma: hoje tem arma que não informa.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 10,
+      "item": "Convite de amizade: quando o jogador está na tela de início, o pedido de amizade não abre um pop-up para ele. Tem que aparecer na tela de início, do mesmo jeito que aparece o convite para a party quando ele já é amigo.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 11,
+      "item": "Bug visual das armas: o raio da arma de raio só aparece para o jogador que está com ela equipada e atirando.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 12,
+      "item": "Bug visual das animações (como abrir um armário): aparentemente só aparecem para o próprio jogador, e só funcionam quando o personagem escolhido é o Drogo.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 13,
+      "item": "Som da abertura do cofre: às vezes sai, às vezes não.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 14,
+      "item": "Filtros nas legendas do mapa: por exemplo, ver só a missão, só os barquinhos que estão saindo ou só os barquinhos disponíveis.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 15,
+      "item": "Seleção de skin dos personagens: tem personagem ficando de fora e não dá para visualizar.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 16,
+      "item": "Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, se estiver próximo do barco, para poder fugir.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 17,
+      "item": "Criar uma granada de som, para atrair os inimigos para outros lugares.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 18,
+      "item": "Deixar a granada de fumaça bem mais forte (buffar).",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 19,
+      "item": "Corrigir a tela de pós-jogo ao chegar na base principal: hoje a soma de abates parece errada. Abates, XP e os outros dados têm que ser individuais de cada jogador, sem mostrar soma, mostrando quanto cada um conseguiu.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 20,
+      "item": "Verificar por que as bases de outros players continuam lá mesmo depois de destruídas, quando o jogo é fechado e aberto de novo. Também verificar por que não é possível destruir a base de um player que não está mais no jogo. Além disso, se o jogador não é da party, a base feita por ele nem deveria abrir para mim.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 21,
+      "item": "Corrigir as casas que estão sem nivelamento correto, para facilitar a movimentação.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 22,
+      "item": "Preencher mais as casas: tem muita casa vazia, sem nada para lootear dentro.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 23,
+      "item": "Item some ao lootear: quando o jogador looteia algo (um corpo, um armário etc.) e coloca um item dele ali dentro, ao fechar e abrir de novo o item some.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 24,
+      "item": "Corrigir itens 3D: colocar o modelo 3D da munição média e da pesada. Tem item que nem tem 3D, por exemplo a célula de recarga não tem o modelo correto e fica parecendo uma munição.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 25,
+      "item": "Criar um sistema que atualize o Discord semanalmente com todas as novidades: tudo o que foi corrigido e onde foram identificadas melhorias.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 26,
+      "item": "Drone: precisa ficar mais próximo para atirar. Hoje ele consegue atirar mesmo de mais longe. Também corrigir porque ele está passando por dentro de paredes e às vezes até dentro da terra.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 27,
+      "item": "Corrigir: hoje o jogador consegue atirar através da parede.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 28,
+      "item": "Buffar a sniper.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 29,
+      "item": "Dano no caminho do tiro: mesmo com a arma mirada num personagem que está atrás, se outro personagem passar na frente, ele também tem que sofrer o dano.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 30,
+      "item": "Missão na party: verificar se, quando um jogador conclui a missão, ela vale para todos ou se cada um precisa concluir sozinho",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 31,
+      "item": "Menu da party: permitir transferir o capitão da party para outro jogador",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 32,
+      "item": "Inventário: mostrar quanto dinheiro o jogador tem disponível",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 33,
+      "item": "Utilitários muito escondidos: aumentar e melhorar",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 34,
+      "item": "Casarão Leste: inimigos surgindo o tempo todo, de forma infinita; corrigir o spawn",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 35,
+      "item": "Colocar marcações em cima dos jogadores da party, para cada um ver onde estão os colegas. Além do pin nos amigos, o jogador também pode escolher colocar um pin no próprio personagem, na hora de iniciar a partida, para facilitar a visualização das cores.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 36,
+      "item": "Item marcado para a party mostrar uma setinha indicando se está acima ou abaixo (ex.: item marcado no segundo andar, e o amigo não sabe).",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 37,
+      "item": "Menu do botão direito na mochila (marcar, largar item): clicar fora tem que fechar o pop-up quando a gente desiste. Hoje ele não fecha.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 38,
+      "item": "Criar sistema de hotkeys, por exemplo largar o item da mochila apertando G, com o jogador podendo escolher as teclas.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 39,
+      "item": "Aumentar a efetividade da habilidade do shield.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 40,
+      "item": "Ajustar o som da abertura do portão da base da expedição.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 41,
+      "item": "Chip antigravitacional: o efeito na tela está forte demais, tem que diminuir.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 42,
+      "item": "Inimigo com drone: quando ele é derrubado e explode, tem que deixar loot, e não simplesmente sumir.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 43,
+      "item": "Corrigir o nome “estimina” para “estamina”.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 44,
+      "item": "Mapa para zarpar: o que fica no sul quase não dá para ler e às vezes desaparece.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 45,
+      "item": "HUD da mira das armas: o jogador tem que poder editar, aumentando ou diminuindo o tamanho. Isso deve ser perguntado antes de ele começar a jogar.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 46,
+      "item": "Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 47,
+      "item": "Ajustar a posição da mão na empunhadura: está ficando errada em algumas armas e alguns personagens.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 48,
+      "item": "Quadro de missões: hoje bloqueia missões e o jogador não sabe o motivo. As missões bloqueadas devem ficar separadas e explicar por que estão bloqueadas.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 49,
+      "item": "Colosso: criar novas habilidades e mudar o funcionamento dele para deixá-lo mais poderoso. Também fazer uma marcação dele no mapa.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 50,
+      "item": "Melhorar a interação com os NPCs: separar onde se veem as missões, onde ele conta a história etc.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 51,
+      "item": "Separar o mapa em regiões com chances maiores de drop de certos itens.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 52,
+      "item": "Balanceamento de itens: itens lendários estão sendo dropados, ajustar principalmente itens como vida e escudo.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 53,
+      "item": "Criar mais habilidades, incluindo habilidades de longa distância para atingir o inimigo.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 54,
+      "item": "Ver se cria um sistema de guia no minimapa, porque às vezes há uma marcação e fica confuso. Talvez criar um traçado.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 55,
+      "item": "Criar mais inimigos com funcionalidades únicas.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 56,
+      "item": "Destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 57,
+      "item": "Corrigir o baú da base que fica dentro da expedição: ele não pode ter conexão com o baú seguro da base segura.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 58,
+      "item": "Iluminação.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    }
+  ]
+}
