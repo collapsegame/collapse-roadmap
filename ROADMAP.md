@@ -1,13 +1,12 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-18T20:03:58-03:00. Total de itens: 58.
+Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
 
-## A fazer: mais urgente (34)
+## A fazer: mais urgente (33)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#3 Marcar itens no chão.** Hoje só é possível marcar itens que estão dentro de algum lugar. Precisa dar para marcar os itens que estão no chão.
-- **#4 Run de expedição tutorial.** Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
 - **#6 Diminuir área de dano da granada de fragmentação.** Diminuir a área de dano da granada de fragmentação.
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
@@ -39,7 +38,7 @@ Atualizado em 2026-12-18T20:03:58-03:00. Total de itens: 58.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
 
-## A fazer: menos urgente (16)
+## A fazer: menos urgente (15)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -51,7 +50,6 @@ Atualizado em 2026-12-18T20:03:58-03:00. Total de itens: 58.
 - **#42 Inimigo com drone deixa loot.** Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.
 - **#43 Corrigir "estimina" para "estamina".** Corrigir o nome "estimina" para "estamina".
 - **#44 Mapa para zarpar: o sul fica ilegível.** Quando você aperta para ver o mapa para zarpar, o que está no sul quase não dá para ler, e às vezes desaparece.
-- **#45 HUD da mira editável.** O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.
 - **#46 Som de caminhada e sons de bolsa balançando.** Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.
 - **#47 Posição da mão na empunhadura.** Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.
 - **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
@@ -66,8 +64,10 @@ Atualizado em 2026-12-18T20:03:58-03:00. Total de itens: 58.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (1)
+## Em andamento (3)
 
+- **#4 Run de expedição tutorial.** Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.
+- **#45 HUD da mira editável.** O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.
 - **#56 Destruição do gerador e estruturas da base.** Correção da destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.
 
 ## Corrigido, falta testar mais a fundo (2)

@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-18T20:03:58-03:00",
+  "atualizado_em": "2026-12-18T20:08:46-03:00",
   "itens": [
     {
       "id": 1,
@@ -34,8 +34,8 @@
       "titulo": "Run de expedição tutorial",
       "descricao": "Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.",
       "item": "Criar uma run de expedição de tutorial, com passo a passo do que o jogador deve fazer: pegar missões, onde colocar cada item, a importância de cada coisa etc.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -403,8 +403,8 @@
       "titulo": "HUD da mira editável",
       "descricao": "O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.",
       "item": "HUD da mira das armas: o jogador tem que poder editar, aumentando ou diminuindo o tamanho. Isso deve ser perguntado antes de ele começar a jogar.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
