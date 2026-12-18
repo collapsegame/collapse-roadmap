@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-18T20:03:17-03:00. Total de itens: 58.
+Atualizado em 2026-12-18T20:03:58-03:00. Total de itens: 58.
 
 ## A fazer: mais urgente (34)
 
@@ -33,7 +33,7 @@ Atualizado em 2026-12-18T20:03:17-03:00. Total de itens: 58.
 - **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
 - **#28 Buffar a sniper.** Buffar a sniper.
 - **#29 Dano em quem passa na frente do tiro.** Quando a arma atirar, mesmo que esteja mirada num personagem que está atrás, se passar um personagem na frente, ele precisa sofrer o dano também.
-- **#30 Missão concluída na party vale para todos?.** Verificar se, quando um jogador da party conclui a missão, ela vale para todo mundo, ou se cada pessoa tem que concluir independentemente.
+- **#30 Missão concluída na party vale para todos?** Verificar se, quando um jogador da party conclui a missão, ela vale para todo mundo, ou se cada pessoa tem que concluir independentemente.
 - **#31 Transferir o capitão da party.** Ao abrir o menu de party, tem que permitir transferir quem é o capitão da party para outro jogador. Hoje parece que não permite.
 - **#32 Dinheiro disponível no inventário.** No inventário precisa aparecer quanto dinheiro o jogador tem disponível.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
