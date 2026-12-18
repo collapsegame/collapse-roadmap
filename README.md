@@ -11,7 +11,7 @@ Fonte oficial do roadmap do jogo **Collapse**. A lista é mantida pela equipe (c
 
 ## Arquivos
 
-- `roadmap.json`: a lista de itens (fonte para o site e para os scripts). Cada item tem `id`, `item`, `status`, `nivel` e `pedido_por`, e o arquivo tem `atualizado_em`.
+- `roadmap.json`: a lista de itens (fonte para o site e para os scripts). Cada item tem `id`, `titulo` (nome curto), `descricao` (a explicação completa de quem pediu), `item` (texto de uma linha, usado pelo site e pelos scripts), `status`, `nivel` e `pedido_por`, e o arquivo tem `atualizado_em`.
   - `status`: `a_fazer`, `em_andamento`, `corrigido_falta_testar` ou `concluido`
   - `nivel` (só em `a_fazer`): `mais_urgente`, `menos_urgente` ou `depois`; vazio nos outros status
 - `ROADMAP.md`: a mesma lista em formato legível, agrupada e com contagem.
