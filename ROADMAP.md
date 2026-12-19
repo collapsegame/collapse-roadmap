@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T03:32:01-03:00. Total de itens: 60.
+Atualizado em 2026-12-19T03:52:37-03:00. Total de itens: 61.
 
 ## A fazer: mais urgente (33)
 
@@ -38,7 +38,7 @@ Atualizado em 2026-12-19T03:32:01-03:00. Total de itens: 60.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 
-## A fazer: menos urgente (14)
+## A fazer: menos urgente (15)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -54,6 +54,7 @@ Atualizado em 2026-12-19T03:32:01-03:00. Total de itens: 60.
 - **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#49 Colosso mais poderoso e marcado no mapa.** Criar novas habilidades e modificar o funcionamento do Colosso de uma maneira que deixe ele mais poderoso. E também fazer uma marcação dele no mapa.
 - **#50 Interação com os NPCs.** Melhorar a interação com os NPCs: distribuir onde se veem as missões, onde ele conta a história etc.
+- **#61 Comprar slots para o baú.** Criar um jeito de comprar slots para o baú.
 
 ## A fazer: pode ficar para depois (depende de outras coisas) (5)
 
