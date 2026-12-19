@@ -1,14 +1,13 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
+Atualizado em 2026-12-19T00:58:03-03:00. Total de itens: 59.
 
-## A fazer: mais urgente (33)
+## A fazer: mais urgente (32)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#3 Marcar itens no chão.** Hoje só é possível marcar itens que estão dentro de algum lugar. Precisa dar para marcar os itens que estão no chão.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
-- **#6 Diminuir área de dano da granada de fragmentação.** Diminuir a área de dano da granada de fragmentação.
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
 - **#9 Tipo de munição de cada arma.** Informar o tipo de munição de cada arma, porque tem arma que não está informando.
@@ -20,7 +19,6 @@ Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
 - **#15 Seleção de skin com personagens de fora.** Na hora de selecionar a skin dos personagens, tem personagem que está ficando de fora e não tem como visualizar.
 - **#16 Inimigo morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
 - **#17 Granada de som.** Criar uma granada de som, para poder chamar os inimigos para outros lugares.
-- **#18 Buffar a granada de fumaça.** A granada de fumaça precisa ser muito buffada.
 - **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu.
 - **#20 Bases de outros players.** Verificar por que as bases de outros players, mesmo depois de destruídas, continuam lá quando o jogo é fechado e aberto. Verificar também por que não é possível destruir a base de um player que não está mais no jogo. E, se o jogador não é da party, a base feita por ele nem deveria abrir para mim. É tudo no mesmo item.
 - **#21 Casas sem nivelamento correto.** Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação.
@@ -37,14 +35,14 @@ Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
 - **#32 Dinheiro disponível no inventário.** No inventário precisa aparecer quanto dinheiro o jogador tem disponível.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
+- **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 
-## A fazer: menos urgente (15)
+## A fazer: menos urgente (14)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
 - **#37 Menu do botão direito fecha ao clicar fora.** Quando a gente clica com o botão direito do mouse num item da mochila (para marcar, largar etc.) e desiste, tem que dar para clicar fora e fechar o pop-up que abriu. Hoje ele não fecha.
 - **#38 Hotkeys.** Criar um sistema de hotkeys. Por exemplo, largar um item da mochila automaticamente apertando a tecla G, com o jogador podendo escolher as teclas.
-- **#39 Shield mais efetivo.** Aumentar a efetividade da habilidade do shield.
 - **#40 Som do portão da base da expedição.** Ajustar o som da abertura do portão da base da expedição.
 - **#41 Efeito do chip antigravitacional forte demais.** O chip antigravitacional está fazendo um efeito muito grande na tela. Tem que diminuir esse efeito.
 - **#42 Inimigo com drone deixa loot.** Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.
@@ -64,9 +62,10 @@ Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (3)
+## Em andamento (4)
 
 - **#4 Run de expedição tutorial.** Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.
+- **#18 Buffar a granada de fumaça.** A granada de fumaça precisa ser muito buffada.
 - **#45 HUD da mira editável.** O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.
 - **#56 Destruição do gerador e estruturas da base.** Correção da destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.
 
@@ -75,6 +74,7 @@ Atualizado em 2026-12-18T20:08:46-03:00. Total de itens: 58.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
 - **#58 Iluminação.**
 
-## Concluído (0)
+## Concluído (2)
 
-- (nada ainda)
+- **#6 Diminuir área de dano da granada de fragmentação.** Diminuir a área de dano da granada de fragmentação.
+- **#39 Shield mais efetivo.** Aumentar a efetividade da habilidade do shield.

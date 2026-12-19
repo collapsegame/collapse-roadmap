@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-18T20:08:46-03:00",
+  "atualizado_em": "2026-12-19T00:58:03-03:00",
   "itens": [
     {
       "id": 1,
@@ -52,8 +52,8 @@
       "titulo": "Diminuir área de dano da granada de fragmentação",
       "descricao": "Diminuir a área de dano da granada de fragmentação.",
       "item": "Diminuir a área de dano da granada de fragmentação.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -160,8 +160,8 @@
       "titulo": "Buffar a granada de fumaça",
       "descricao": "A granada de fumaça precisa ser muito buffada.",
       "item": "Deixar a granada de fumaça bem mais forte (buffar).",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -349,8 +349,8 @@
       "titulo": "Shield mais efetivo",
       "descricao": "Aumentar a efetividade da habilidade do shield.",
       "item": "Aumentar a efetividade da habilidade do shield.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -522,6 +522,15 @@
       "item": "Iluminação.",
       "status": "corrigido_falta_testar",
       "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 59,
+      "titulo": "Opção para destravar o boneco quando ficar preso",
+      "descricao": "Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
+      "item": "Opção para destravar o boneco quando ficar preso: Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     }
   ]
