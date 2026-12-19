@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T04:13:40-03:00. Total de itens: 63.
+Atualizado em 2026-12-19T04:14:20-03:00. Total de itens: 63.
 
 ## A fazer: mais urgente (35)
 
@@ -38,7 +38,7 @@ Atualizado em 2026-12-19T04:13:40-03:00. Total de itens: 63.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
-- **#63 Correções no tutorial.** Fazer com que os NPCs apareçam no minimapa. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar. Depois que o jogador termina de conversar com o NPC e pega o item, o tutorial tem que falar para ele apertar ESC ou o botão X para sair. Configurar adequadamente para o controle, porque tem hora que ele manda apertar Y e A.
+- **#63 Correções no tutorial.** Fazer com que os NPCs apareçam no minimapa. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar. Depois que o jogador termina de conversar com o NPC e pega o item, o tutorial tem que falar para ele apertar ESC ou o botão X para sair. Configurar adequadamente para o controle, porque tem hora que ele manda apertar Y e A. Falar para o jogador marcar para pegar o "meu equipamento" e não o kit gratuito, que vem como padrão, apenas explicando a diferença entre eles.
 
 ## A fazer: menos urgente (15)
 
