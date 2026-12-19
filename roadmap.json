@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-19T04:27:20-03:00",
+  "atualizado_em": "2026-12-19T20:49:18-03:00",
   "itens": [
     {
       "id": 1,
@@ -25,8 +25,8 @@
       "titulo": "Marcar itens no chão",
       "descricao": "Hoje só é possível marcar itens que estão dentro de algum lugar. Precisa dar para marcar os itens que estão no chão.",
       "item": "Poder marcar itens que estão no chão. Hoje só dá para marcar itens que estão dentro de algum lugar.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -34,7 +34,7 @@
       "titulo": "Run de expedição tutorial",
       "descricao": "Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.",
       "item": "Criar uma run de expedição de tutorial, com passo a passo do que o jogador deve fazer: pegar missões, onde colocar cada item, a importância de cada coisa etc.",
-      "status": "em_andamento",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -79,8 +79,8 @@
       "titulo": "Tipo de munição de cada arma",
       "descricao": "Informar o tipo de munição de cada arma, porque tem arma que não está informando.",
       "item": "Informar o tipo de munição de cada arma: hoje tem arma que não informa.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -142,8 +142,8 @@
       "titulo": "Inimigo morto se arrastando: 30 s para 1 min",
       "descricao": "Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.",
       "item": "Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, se estiver próximo do barco, para poder fugir.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -169,8 +169,8 @@
       "titulo": "Tela de pós-jogo com dados de cada jogador",
       "descricao": "Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu.",
       "item": "Corrigir a tela de pós-jogo ao chegar na base principal: hoje a soma de abates parece errada. Abates, XP e os outros dados têm que ser individuais de cada jogador, sem mostrar soma, mostrando quanto cada um conseguiu.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -259,8 +259,8 @@
       "titulo": "Dano em quem passa na frente do tiro",
       "descricao": "Quando a arma atirar, mesmo que esteja mirada num personagem que está atrás, se passar um personagem na frente, ele precisa sofrer o dano também.",
       "item": "Dano no caminho do tiro: mesmo com a arma mirada num personagem que está atrás, se outro personagem passar na frente, ele também tem que sofrer o dano.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -520,7 +520,7 @@
       "titulo": "Iluminação",
       "descricao": "",
       "item": "Iluminação.",
-      "status": "corrigido_falta_testar",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -565,7 +565,7 @@
       "titulo": "Correções no tutorial",
       "descricao": "Regra geral: o tutorial não pergunta e não usa botões de continuar ou começar. Ele informa o que o jogador tem que fazer, identifica que o jogador fez e continua a partir disso. O jogador sempre tem que clicar onde o tutorial está guiando. Na base, antes da expedição: fazer com que os NPCs e o quadro de missões apareçam no minimapa. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar. Depois que o jogador termina de conversar com o NPC e pega o item, o tutorial tem que falar para ele apertar ESC ou o botão X para sair. Configurar adequadamente para o controle, porque tem hora que ele manda apertar Y e A. Quando o tutorial fala que o jogador vai poder pegar missões, informar que elas podem ser pegas tanto com os NPCs quanto no quadro de missões. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Antes de pegar o barco, o tutorial manda o jogador abrir o inventário e mostra como funciona a mochila, explicando para que serve cada coisa: por exemplo, colocar a munição leve para a arma leve atirar, colocar a cura, colocar o escudo e ter a bolsa. No barco: quando o jogador vai escolher entre o equipamento gratuito e o equipamento dele, o tutorial mostra a diferença entre os dois, explica que nessa jogada de tutorial recomenda entrar com o equipamento dele e só permite selecionar o equipamento dele. Dentro da expedição: hoje a navegação no passo a passo está confusa, porque ele para o jogo, pede para o jogador fazer uma ação, o jogador faz e ele não considera. Ele deveria ficar mostrando na tela \"aperte tal botão\", \"faça determinada ação\", e só continuar quando o jogador faz aquela ação. Por exemplo, se manda o jogador pegar uma granada, assim que ele aperta a letra Q e chega na granada, o tutorial continua. Colocar para o jogador uma meta do que ele deve fazer quando matar o inimigo: mostrar o que ele deve pegar, como puxa para a bolsa dele e como coloca na barra de uso rápido. Depois que ele completar a quantidade de inimigos, mandar uma quantidade exata e pequena de inimigos, dos mais fáceis, para ele matar. E depois guiar o jogador para voltar para o barco, chamar o barco e ir embora. Na volta à base: na tela que aparece que ele completou, o tutorial explica o que é essa tela, um por um: o XP que foi ganho, os itens que ele pegou, o que significa \"guardar tudo\" e os botões lá embaixo. Em seguida, mostra para onde as coisas foram: o que foi guardado no baú e o que ficou na bolsa do jogador. Depois deixa o jogador continuar. Quando o jogador terminar todo o passo a passo, o tutorial informa que está completo.",
       "item": "Correções no tutorial: Regra geral: o tutorial não pergunta e não usa botões de continuar ou começar. Ele informa o que o jogador tem que fazer, identifica que o jogador fez e continua a partir disso. O jogador sempre tem que clicar onde o tutorial está guiando. Na base, antes da expedição: fazer com que os NPCs e o quadro de missões apareçam no minimapa. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar. Depois que o jogador termina de conversar com o NPC e pega o item, o tutorial tem que falar para ele apertar ESC ou o botão X para sair. Configurar adequadamente para o controle, porque tem hora que ele manda apertar Y e A. Quando o tutorial fala que o jogador vai poder pegar missões, informar que elas podem ser pegas tanto com os NPCs quanto no quadro de missões. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Antes de pegar o barco, o tutorial manda o jogador abrir o inventário e mostra como funciona a mochila, explicando para que serve cada coisa: por exemplo, colocar a munição leve para a arma leve atirar, colocar a cura, colocar o escudo e ter a bolsa. No barco: quando o jogador vai escolher entre o equipamento gratuito e o equipamento dele, o tutorial mostra a diferença entre os dois, explica que nessa jogada de tutorial recomenda entrar com o equipamento dele e só permite selecionar o equipamento dele. Dentro da expedição: hoje a navegação no passo a passo está confusa, porque ele para o jogo, pede para o jogador fazer uma ação, o jogador faz e ele não considera. Ele deveria ficar mostrando na tela \"aperte tal botão\", \"faça determinada ação\", e só continuar quando o jogador faz aquela ação. Por exemplo, se manda o jogador pegar uma granada, assim que ele aperta a letra Q e chega na granada, o tutorial continua. Colocar para o jogador uma meta do que ele deve fazer quando matar o inimigo: mostrar o que ele deve pegar, como puxa para a bolsa dele e como coloca na barra de uso rápido. Depois que ele completar a quantidade de inimigos, mandar uma quantidade exata e pequena de inimigos, dos mais fáceis, para ele matar. E depois guiar o jogador para voltar para o barco, chamar o barco e ir embora. Na volta à base: na tela que aparece que ele completou, o tutorial explica o que é essa tela, um por um: o XP que foi ganho, os itens que ele pegou, o que significa \"guardar tudo\" e os botões lá embaixo. Em seguida, mostra para onde as coisas foram: o que foi guardado no baú e o que ficou na bolsa do jogador. Depois deixa o jogador continuar. Quando o jogador terminar todo o passo a passo, o tutorial informa que está completo.",
-      "status": "em_andamento",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -574,8 +574,8 @@
       "titulo": "NPCs e quadro de missões no minimapa",
       "descricao": "No jogo normal, fora do tutorial, os NPCs e o quadro de missões têm que ficar marcados no minimapa, assim como no tutorial.",
       "item": "NPCs e quadro de missões no minimapa: No jogo normal, fora do tutorial, os NPCs e o quadro de missões têm que ficar marcados no minimapa, assim como no tutorial.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "concluido",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -585,6 +585,15 @@
       "item": "Missão do Davi: tempo das bigornas: Na missão do Davi, o jogador tem que bater nas bigornas para desbloquear o chefe, mas isso está acontecendo muito rápido: quando o jogador percebe que é só bater na bigorna, ele faz isso bem rápido e acaba eliminando o chefe muito rápido. O certo é que as bigornas demorem um tempo para ficar liberadas, com alguma coisa mostrando o tempo até a bigorna ficar liberada para poder bater nela e continuar.",
       "status": "a_fazer",
       "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 66,
+      "titulo": "Baú lotado ao fabricar",
+      "descricao": "Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.",
+      "item": "Baú lotado ao fabricar: Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     }
   ]
