@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-19T03:54:56-03:00",
+  "atualizado_em": "2026-12-19T04:12:50-03:00",
   "itens": [
     {
       "id": 1,
@@ -160,7 +160,7 @@
       "titulo": "Buffar a granada de fumaça",
       "descricao": "A granada de fumaça precisa ser muito buffada.",
       "item": "Deixar a granada de fumaça bem mais forte (buffar).",
-      "status": "em_andamento",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -403,7 +403,7 @@
       "titulo": "HUD da mira editável",
       "descricao": "O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.",
       "item": "HUD da mira das armas: o jogador tem que poder editar, aumentando ou diminuindo o tamanho. Isso deve ser perguntado antes de ele começar a jogar.",
-      "status": "em_andamento",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -502,7 +502,7 @@
       "titulo": "Destruição do gerador e estruturas da base",
       "descricao": "Correção da destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.",
       "item": "Destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.",
-      "status": "em_andamento",
+      "status": "concluido",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -556,6 +556,15 @@
       "titulo": "Luz, som e cores para item raro",
       "descricao": "Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.",
       "item": "Luz, som e cores para item raro: Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 63,
+      "titulo": "Correções no tutorial",
+      "descricao": "Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.",
+      "item": "Correções no tutorial: Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.",
       "status": "a_fazer",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"

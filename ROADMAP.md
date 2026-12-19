@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T03:54:56-03:00. Total de itens: 62.
+Atualizado em 2026-12-19T04:12:50-03:00. Total de itens: 63.
 
-## A fazer: mais urgente (34)
+## A fazer: mais urgente (35)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
@@ -38,6 +38,7 @@ Atualizado em 2026-12-19T03:54:56-03:00. Total de itens: 62.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
+- **#63 Correções no tutorial.** Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.
 
 ## A fazer: menos urgente (15)
 
@@ -65,19 +66,19 @@ Atualizado em 2026-12-19T03:54:56-03:00. Total de itens: 62.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (4)
+## Em andamento (1)
 
 - **#4 Run de expedição tutorial.** Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.
-- **#18 Buffar a granada de fumaça.** A granada de fumaça precisa ser muito buffada.
-- **#45 HUD da mira editável.** O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.
-- **#56 Destruição do gerador e estruturas da base.** Correção da destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.
 
 ## Corrigido, falta testar mais a fundo (2)
 
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
 - **#58 Iluminação.**
 
-## Concluído (2)
+## Concluído (5)
 
 - **#6 Diminuir área de dano da granada de fragmentação.** Diminuir a área de dano da granada de fragmentação.
+- **#18 Buffar a granada de fumaça.** A granada de fumaça precisa ser muito buffada.
 - **#39 Shield mais efetivo.** Aumentar a efetividade da habilidade do shield.
+- **#45 HUD da mira editável.** O HUD das miras das armas tem que ser editável, para o jogador aumentar ou diminuir o tamanho. Isso deve ser perguntado antes de o jogador começar a jogar o jogo.
+- **#56 Destruição do gerador e estruturas da base.** Correção da destruição do gerador e de outras estruturas da base, com ordem de hierarquia para os inimigos atacarem.
