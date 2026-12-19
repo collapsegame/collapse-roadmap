@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T04:12:50-03:00. Total de itens: 63.
+Atualizado em 2026-12-19T04:13:10-03:00. Total de itens: 63.
 
 ## A fazer: mais urgente (35)
 
@@ -38,7 +38,7 @@ Atualizado em 2026-12-19T04:12:50-03:00. Total de itens: 63.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
-- **#63 Correções no tutorial.** Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.
+- **#63 Correções no tutorial.** Fazer com que os NPCs apareçam no minimapa. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar.
 
 ## A fazer: menos urgente (15)
 

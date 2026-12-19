@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-19T04:12:50-03:00",
+  "atualizado_em": "2026-12-19T04:13:10-03:00",
   "itens": [
     {
       "id": 1,
@@ -563,8 +563,8 @@
     {
       "id": 63,
       "titulo": "Correções no tutorial",
-      "descricao": "Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.",
-      "item": "Correções no tutorial: Fazer com que os NPCs apareçam no minimapa. E, em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador.",
+      "descricao": "Fazer com que os NPCs apareçam no minimapa. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar.",
+      "item": "Correções no tutorial: Fazer com que os NPCs apareçam no minimapa. Em vez de dar apenas 30 munições, o tutorial tem que dar pelo menos 120 munições para o jogador. Deixar mais visível a setinha que aponta para o NPC na locomoção. Obrigar o jogador a clicar no botão certo: não deixar abrir outro NPC que não seja o NPC que está acionado, nem clicar para fazer outro item que não seja o indicado. Fazer o item piscar na tela, mostrando onde ele deve clicar, e não deixar clicar em nenhum outro lugar.",
       "status": "a_fazer",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
