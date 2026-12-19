@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-19T00:58:03-03:00",
+  "atualizado_em": "2026-12-19T03:32:01-03:00",
   "itens": [
     {
       "id": 1,
@@ -529,6 +529,15 @@
       "titulo": "Opção para destravar o boneco quando ficar preso",
       "descricao": "Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
       "item": "Opção para destravar o boneco quando ficar preso: Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 60,
+      "titulo": "Inimigos do segundo andar aparecendo na tela",
+      "descricao": "Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.",
+      "item": "Inimigos do segundo andar aparecendo na tela: Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.",
       "status": "a_fazer",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"

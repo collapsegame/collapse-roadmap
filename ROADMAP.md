@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T00:58:03-03:00. Total de itens: 59.
+Atualizado em 2026-12-19T03:32:01-03:00. Total de itens: 60.
 
-## A fazer: mais urgente (32)
+## A fazer: mais urgente (33)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
@@ -36,6 +36,7 @@ Atualizado em 2026-12-19T00:58:03-03:00. Total de itens: 59.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
+- **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 
 ## A fazer: menos urgente (14)
 
