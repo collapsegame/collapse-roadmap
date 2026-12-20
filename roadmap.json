@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T03:24:00-03:00",
+  "atualizado_em": "2026-12-20T03:28:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -635,8 +635,8 @@
     {
       "id": 71,
       "titulo": "Tempestade mais difícil",
-      "descricao": "Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade.",
-      "item": "Tempestade mais difícil: Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade.",
+      "descricao": "Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade. Também diminuir a quantidade de barcos.",
+      "item": "Tempestade mais difícil: Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade. Também diminuir a quantidade de barcos.",
       "status": "a_fazer",
       "nivel": "menos_urgente",
       "pedido_por": "Henrique"

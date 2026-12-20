@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T03:24:00-03:00. Total de itens: 71.
+Atualizado em 2026-12-20T03:28:00-03:00. Total de itens: 71.
 
 ## A fazer: mais urgente (26)
 
@@ -47,7 +47,7 @@ Atualizado em 2026-12-20T03:24:00-03:00. Total de itens: 71.
 - **#49 Colosso mais poderoso e marcado no mapa.** Criar novas habilidades e modificar o funcionamento do Colosso de uma maneira que deixe ele mais poderoso. E também fazer uma marcação dele no mapa.
 - **#50 Interação com os NPCs.** Melhorar a interação com os NPCs: distribuir onde se veem as missões, onde ele conta a história etc.
 - **#61 Comprar slots para o baú.** Criar um jeito de comprar slots para o baú.
-- **#71 Tempestade mais difícil.** Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade.
+- **#71 Tempestade mais difícil.** Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade. Também diminuir a quantidade de barcos.
 
 ## A fazer: pode ficar para depois (depende de outras coisas) (5)
 
