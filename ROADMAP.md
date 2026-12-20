@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T04:00:00-03:00. Total de itens: 71.
+Atualizado em 2026-12-20T04:05:00-03:00. Total de itens: 71.
 
-## A fazer: mais urgente (26)
+## A fazer: mais urgente (25)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
@@ -25,7 +25,6 @@ Atualizado em 2026-12-20T04:00:00-03:00. Total de itens: 71.
 - **#32 Dinheiro disponível no inventário.** No inventário precisa aparecer quanto dinheiro o jogador tem disponível.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
-- **#60 Inimigos e jogadores do andar de cima aparecendo na tela.** Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
 - **#65 Missão do Davi: tempo das bigornas.** Na missão do Davi, o jogador tem que bater nas bigornas para desbloquear o chefe, mas isso está acontecendo muito rápido: quando o jogador percebe que é só bater na bigorna, ele faz isso bem rápido e acaba eliminando o chefe muito rápido. O certo é que as bigornas demorem um tempo para ficar liberadas, com alguma coisa mostrando o tempo até a bigorna ficar liberada para poder bater nela e continuar.
 - **#68 Bolsa gratuita: permitir destruir.** Hoje a bolsa gratuita só pode ser largada. Tem que permitir destruir a bolsa também.
@@ -57,11 +56,12 @@ Atualizado em 2026-12-20T04:00:00-03:00. Total de itens: 71.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (5)
+## Em andamento (6)
 
 - **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
+- **#60 Inimigos e jogadores do andar de cima aparecendo na tela.** Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 - **#70 Barco: deixar o meu kit já selecionado.** Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.
 

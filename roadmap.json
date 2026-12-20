@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T04:00:00-03:00",
+  "atualizado_em": "2026-12-20T04:05:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -538,8 +538,8 @@
       "titulo": "Inimigos e jogadores do andar de cima aparecendo na tela",
       "descricao": "Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.",
       "item": "Inimigos e jogadores do andar de cima aparecendo na tela: Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
