@@ -1,14 +1,14 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-19T20:49:18-03:00",
+  "atualizado_em": "2026-12-20T00:59:50-03:00",
   "itens": [
     {
       "id": 1,
       "titulo": "Tiro bate no teto no casarão (1º andar)",
       "descricao": "Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.",
       "item": "Ver por que o tiro bate no teto dentro do casarão: no primeiro andar, atirando com ou sem mira, o disparo acerta o teto.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -70,8 +70,8 @@
       "titulo": "Dicas e dificuldade nas missões",
       "descricao": "Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.",
       "item": "Colocar dicas nas missões: cada missão tem que informar o nível de dificuldade e dar dicas de como concluir da melhor forma.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -139,9 +139,9 @@
     },
     {
       "id": 16,
-      "titulo": "Inimigo morto se arrastando: 30 s para 1 min",
-      "descricao": "Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.",
-      "item": "Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, se estiver próximo do barco, para poder fugir.",
+      "titulo": "Jogador morto se arrastando: 30 s para 1 min",
+      "descricao": "Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.",
+      "item": "Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -205,8 +205,8 @@
       "titulo": "Item some em corpo ou armário",
       "descricao": "Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.",
       "item": "Item some ao lootear: quando o jogador looteia algo (um corpo, um armário etc.) e coloca um item dele ali dentro, ao fechar e abrir de novo o item some.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -229,11 +229,11 @@
     },
     {
       "id": 26,
-      "titulo": "Drone: atirar mais perto e não atravessar paredes",
-      "descricao": "O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra.",
-      "item": "Drone: precisa ficar mais próximo para atirar. Hoje ele consegue atirar mesmo de mais longe. Também corrigir porque ele está passando por dentro de paredes e às vezes até dentro da terra.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "titulo": "Drone: atirar mais perto, não atravessar paredes e deixar loot",
+      "descricao": "O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.",
+      "item": "O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.",
+      "status": "em_andamento",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -241,8 +241,8 @@
       "titulo": "Tiro atravessa a parede",
       "descricao": "Hoje o jogador consegue atirar através da parede. Corrigir.",
       "item": "Corrigir: hoje o jogador consegue atirar através da parede.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -430,8 +430,8 @@
       "titulo": "Quadro de missões: bloqueadas separadas e com motivo",
       "descricao": "O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.",
       "item": "Quadro de missões: hoje bloqueia missões e o jogador não sabe o motivo. As missões bloqueadas devem ficar separadas e explicar por que estão bloqueadas.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -529,8 +529,8 @@
       "titulo": "Opção para destravar o boneco quando ficar preso",
       "descricao": "Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
       "item": "Opção para destravar o boneco quando ficar preso: Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
-      "status": "a_fazer",
-      "nivel": "mais_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -592,6 +592,15 @@
       "titulo": "Baú lotado ao fabricar",
       "descricao": "Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.",
       "item": "Baú lotado ao fabricar: Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 67,
+      "titulo": "Reduto da praça: correções",
+      "descricao": "Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.",
+      "item": "Reduto da praça: correções: Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"

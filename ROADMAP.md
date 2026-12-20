@@ -1,14 +1,12 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-19T20:49:18-03:00. Total de itens: 66.
+Atualizado em 2026-12-20T00:59:50-03:00. Total de itens: 67.
 
-## A fazer: mais urgente (30)
+## A fazer: mais urgente (24)
 
-- **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
-- **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
 - **#10 Pop-up de convite de amizade na tela de início.** Quando a gente convida alguém para ser amigo, a informação não abre um pop-up na tela do jogador quando ele está na tela de início. Tem que aparecer essa informação na tela de início, assim como aparece quando a gente convida ele para a party quando ele já é amigo.
 - **#11 Bug visual da arma de raio.** Bug visual das armas: a arma de raio só aparece para o jogador que está com ela equipada e atirando. Quem atira vê os raios saindo da arma e pegando nos inimigos, mas para os outros jogadores isso não aparece.
 - **#12 Bug das animações (só com o Drogo).** Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.
@@ -19,23 +17,19 @@ Atualizado em 2026-12-19T20:49:18-03:00. Total de itens: 66.
 - **#20 Bases de outros players.** Verificar por que as bases de outros players, mesmo depois de destruídas, continuam lá quando o jogo é fechado e aberto. Verificar também por que não é possível destruir a base de um player que não está mais no jogo. E, se o jogador não é da party, a base feita por ele nem deveria abrir para mim. É tudo no mesmo item.
 - **#21 Casas sem nivelamento correto.** Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação.
 - **#22 Preencher mais as casas vazias de loot.** Tem muita casa vazia, sem nada para lootear dentro. Precisa preencher mais.
-- **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#24 Itens 3D: munição média e pesada, célula de recarga.** Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição.
 - **#25 Atualização semanal no Discord.** Criar um sistema que atualize o Discord semanalmente com todas as novidades: tudo o que é corrigido e também onde foram identificadas melhorias.
-- **#26 Drone: atirar mais perto e não atravessar paredes.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra.
-- **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
 - **#28 Buffar a sniper.** Buffar a sniper.
 - **#30 Missão concluída na party vale para todos?** Verificar se, quando um jogador da party conclui a missão, ela vale para todo mundo, ou se cada pessoa tem que concluir independentemente.
 - **#31 Transferir o capitão da party.** Ao abrir o menu de party, tem que permitir transferir quem é o capitão da party para outro jogador. Hoje parece que não permite.
 - **#32 Dinheiro disponível no inventário.** No inventário precisa aparecer quanto dinheiro o jogador tem disponível.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
-- **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
 - **#65 Missão do Davi: tempo das bigornas.** Na missão do Davi, o jogador tem que bater nas bigornas para desbloquear o chefe, mas isso está acontecendo muito rápido: quando o jogador percebe que é só bater na bigorna, ele faz isso bem rápido e acaba eliminando o chefe muito rápido. O certo é que as bigornas demorem um tempo para ficar liberadas, com alguma coisa mostrando o tempo até a bigorna ficar liberada para poder bater nela e continuar.
 
-## A fazer: menos urgente (15)
+## A fazer: menos urgente (14)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -48,7 +42,6 @@ Atualizado em 2026-12-19T20:49:18-03:00. Total de itens: 66.
 - **#44 Mapa para zarpar: o sul fica ilegível.** Quando você aperta para ver o mapa para zarpar, o que está no sul quase não dá para ler, e às vezes desaparece.
 - **#46 Som de caminhada e sons de bolsa balançando.** Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.
 - **#47 Posição da mão na empunhadura.** Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.
-- **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#49 Colosso mais poderoso e marcado no mapa.** Criar novas habilidades e modificar o funcionamento do Colosso de uma maneira que deixe ele mais poderoso. E também fazer uma marcação dele no mapa.
 - **#50 Interação com os NPCs.** Melhorar a interação com os NPCs: distribuir onde se veem as missões, onde ele conta a história etc.
 - **#61 Comprar slots para o baú.** Criar um jeito de comprar slots para o baú.
@@ -61,14 +54,22 @@ Atualizado em 2026-12-19T20:49:18-03:00. Total de itens: 66.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (2)
+## Em andamento (4)
 
-- **#16 Inimigo morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o inimigo morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
-- **#66 Baú lotado ao fabricar.** Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.
+- **#16 Jogador morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
+- **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
+- **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
+- **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 
-## Corrigido, falta testar mais a fundo (1)
+## Corrigido, falta testar mais a fundo (7)
 
+- **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
+- **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
+- **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
+- **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
+- **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
+- **#66 Baú lotado ao fabricar.** Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.
 
 ## Concluído (13)
 
