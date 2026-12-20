@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T03:35:00-03:00",
+  "atualizado_em": "2026-12-20T04:00:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -535,9 +535,9 @@
     },
     {
       "id": 60,
-      "titulo": "Inimigos do segundo andar aparecendo na tela",
-      "descricao": "Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.",
-      "item": "Inimigos do segundo andar aparecendo na tela: Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.",
+      "titulo": "Inimigos e jogadores do andar de cima aparecendo na tela",
+      "descricao": "Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.",
+      "item": "Inimigos e jogadores do andar de cima aparecendo na tela: Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.",
       "status": "a_fazer",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"

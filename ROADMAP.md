@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T03:35:00-03:00. Total de itens: 71.
+Atualizado em 2026-12-20T04:00:00-03:00. Total de itens: 71.
 
 ## A fazer: mais urgente (26)
 
@@ -25,7 +25,7 @@ Atualizado em 2026-12-20T03:35:00-03:00. Total de itens: 71.
 - **#32 Dinheiro disponível no inventário.** No inventário precisa aparecer quanto dinheiro o jogador tem disponível.
 - **#33 Utilitários muito escondidos.** Os utilitários estão muito escondidos. Tem que aumentar e melhorar.
 - **#34 Casarão Leste: inimigos infinitos.** No Casarão Leste, parece que ficam surgindo inimigos o tempo todo, de maneira infinita. Eles não podem surgir dessa maneira; tem que corrigir.
-- **#60 Inimigos do segundo andar aparecendo na tela.** Quando os inimigos estão no segundo andar e o jogador está no primeiro, eles ficam aparecendo na tela.
+- **#60 Inimigos e jogadores do andar de cima aparecendo na tela.** Quando os inimigos estão no andar de cima e o jogador está no andar de baixo, todos eles ficam aparecendo na tela. Não são só os inimigos: os outros jogadores também aparecem.
 - **#62 Luz, som e cores para item raro.** Quando dropar item raro, tem que ter uma luz e um som. Também tem que criar diferenças nas cores.
 - **#65 Missão do Davi: tempo das bigornas.** Na missão do Davi, o jogador tem que bater nas bigornas para desbloquear o chefe, mas isso está acontecendo muito rápido: quando o jogador percebe que é só bater na bigorna, ele faz isso bem rápido e acaba eliminando o chefe muito rápido. O certo é que as bigornas demorem um tempo para ficar liberadas, com alguma coisa mostrando o tempo até a bigorna ficar liberada para poder bater nela e continuar.
 - **#68 Bolsa gratuita: permitir destruir.** Hoje a bolsa gratuita só pode ser largada. Tem que permitir destruir a bolsa também.
