@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T05:35:00-03:00",
+  "atualizado_em": "2026-12-20T05:59:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -232,7 +232,7 @@
       "titulo": "Drone: atirar mais perto, não atravessar paredes e deixar loot",
       "descricao": "O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.",
       "item": "O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
