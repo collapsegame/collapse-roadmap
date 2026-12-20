@@ -1,13 +1,13 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T04:05:00-03:00",
+  "atualizado_em": "2026-12-20T05:35:00-03:00",
   "itens": [
     {
       "id": 1,
       "titulo": "Tiro bate no teto no casarão (1º andar)",
       "descricao": "Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.",
       "item": "Ver por que o tiro bate no teto dentro do casarão: no primeiro andar, atirando com ou sem mira, o disparo acerta o teto.",
-      "status": "corrigido_falta_testar",
+      "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -241,7 +241,7 @@
       "titulo": "Tiro atravessa a parede",
       "descricao": "Hoje o jogador consegue atirar através da parede. Corrigir.",
       "item": "Corrigir: hoje o jogador consegue atirar através da parede.",
-      "status": "corrigido_falta_testar",
+      "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
     },
