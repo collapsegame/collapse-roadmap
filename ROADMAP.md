@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T05:59:00-03:00. Total de itens: 71.
+Atualizado em 2026-12-20T06:05:00-03:00. Total de itens: 71.
 
 ## A fazer: mais urgente (25)
 
@@ -30,7 +30,7 @@ Atualizado em 2026-12-20T05:59:00-03:00. Total de itens: 71.
 - **#68 Bolsa gratuita: permitir destruir.** Hoje a bolsa gratuita só pode ser largada. Tem que permitir destruir a bolsa também.
 - **#69 Orbe escudo equipa no clique duplo com o baú aberto.** Quando o orbe escudo está na mochila e o baú está aberto, ao clicar duas vezes nele, em vez de enviar o item ele está sendo equipado. Tem que corrigir para o clique duplo transferir o item, e não equipar.
 
-## A fazer: menos urgente (15)
+## A fazer: menos urgente (14)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -38,7 +38,6 @@ Atualizado em 2026-12-20T05:59:00-03:00. Total de itens: 71.
 - **#38 Hotkeys.** Criar um sistema de hotkeys. Por exemplo, largar um item da mochila automaticamente apertando a tecla G, com o jogador podendo escolher as teclas.
 - **#40 Som do portão da base da expedição.** Ajustar o som da abertura do portão da base da expedição.
 - **#41 Efeito do chip antigravitacional forte demais.** O chip antigravitacional está fazendo um efeito muito grande na tela. Tem que diminuir esse efeito.
-- **#42 Inimigo com drone deixa loot.** Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.
 - **#43 Corrigir "estimina" para "estamina".** Corrigir o nome "estimina" para "estamina".
 - **#44 Mapa para zarpar: o sul fica ilegível.** Quando você aperta para ver o mapa para zarpar, o que está no sul quase não dá para ler, e às vezes desaparece.
 - **#46 Som de caminhada e sons de bolsa balançando.** Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.
@@ -66,11 +65,12 @@ Atualizado em 2026-12-20T05:59:00-03:00. Total de itens: 71.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 - **#70 Barco: deixar o meu kit já selecionado.** Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.
 
-## Corrigido, falta testar mais a fundo (6)
+## Corrigido, falta testar mais a fundo (7)
 
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
 - **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
+- **#42 Inimigo com drone deixa loot.** Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.
 - **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
 - **#66 Baú lotado ao fabricar.** Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.

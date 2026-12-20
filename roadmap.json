@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T05:59:00-03:00",
+  "atualizado_em": "2026-12-20T06:05:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -376,8 +376,8 @@
       "titulo": "Inimigo com drone deixa loot",
       "descricao": "Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.",
       "item": "Inimigo com drone: quando ele é derrubado e explode, tem que deixar loot, e não simplesmente sumir.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
