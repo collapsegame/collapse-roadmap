@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T03:05:00-03:00. Total de itens: 70.
+Atualizado em 2026-12-20T03:14:00-03:00. Total de itens: 70.
 
 ## A fazer: mais urgente (26)
 
@@ -56,9 +56,8 @@ Atualizado em 2026-12-20T03:05:00-03:00. Total de itens: 70.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (5)
+## Em andamento (4)
 
-- **#16 Jogador morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
@@ -74,12 +73,13 @@ Atualizado em 2026-12-20T03:05:00-03:00. Total de itens: 70.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
 - **#66 Baú lotado ao fabricar.** Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.
 
-## Concluído (13)
+## Concluído (14)
 
 - **#3 Marcar itens no chão.** Hoje só é possível marcar itens que estão dentro de algum lugar. Precisa dar para marcar os itens que estão no chão.
 - **#4 Run de expedição tutorial.** Fazer uma run de expedição de tutorial, que mostre vários passo a passo do que o jogador deve fazer: desde pegar missões, onde ele coloca cada item, a importância de cada coisa etc.
 - **#6 Diminuir área de dano da granada de fragmentação.** Diminuir a área de dano da granada de fragmentação.
 - **#9 Tipo de munição de cada arma.** Informar o tipo de munição de cada arma, porque tem arma que não está informando.
+- **#16 Jogador morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
 - **#18 Buffar a granada de fumaça.** A granada de fumaça precisa ser muito buffada.
 - **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu.
 - **#29 Dano em quem passa na frente do tiro.** Quando a arma atirar, mesmo que esteja mirada num personagem que está atrás, se passar um personagem na frente, ele precisa sofrer o dano também.
