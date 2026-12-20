@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T00:59:50-03:00",
+  "atualizado_em": "2026-12-20T01:09:24-03:00",
   "itens": [
     {
       "id": 1,
@@ -205,7 +205,7 @@
       "titulo": "Item some em corpo ou armário",
       "descricao": "Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.",
       "item": "Item some ao lootear: quando o jogador looteia algo (um corpo, um armário etc.) e coloca um item dele ali dentro, ao fechar e abrir de novo o item some.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },

@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-20T00:59:50-03:00. Total de itens: 67.
+Atualizado em 2026-12-20T01:09:24-03:00. Total de itens: 67.
 
 ## A fazer: mais urgente (24)
 
@@ -54,17 +54,17 @@ Atualizado em 2026-12-20T00:59:50-03:00. Total de itens: 67.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (4)
+## Em andamento (3)
 
 - **#16 Jogador morto se arrastando: 30 s para 1 min.** Aumentar de 30 segundos para 1 minuto o tempo em que o jogador morto fica se arrastando. E permitir que ele chame o barco, caso esteja próximo do barco, para poder fugir.
-- **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 
-## Corrigido, falta testar mais a fundo (7)
+## Corrigido, falta testar mais a fundo (8)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
+- **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
 - **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
