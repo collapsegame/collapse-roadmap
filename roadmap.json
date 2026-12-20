@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T06:05:00-03:00",
+  "atualizado_em": "2026-12-20T06:15:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -628,7 +628,7 @@
       "titulo": "Barco: deixar o meu kit já selecionado",
       "descricao": "Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.",
       "item": "Barco: deixar o meu kit já selecionado: Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
