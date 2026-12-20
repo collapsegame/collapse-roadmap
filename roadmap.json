@@ -1,13 +1,13 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-20T06:15:00-03:00",
+  "atualizado_em": "2026-12-20T14:55:00-03:00",
   "itens": [
     {
       "id": 1,
       "titulo": "Tiro bate no teto no casarão (1º andar)",
       "descricao": "Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.",
       "item": "Ver por que o tiro bate no teto dentro do casarão: no primeiro andar, atirando com ou sem mira, o disparo acerta o teto.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -241,7 +241,7 @@
       "titulo": "Tiro atravessa a parede",
       "descricao": "Hoje o jogador consegue atirar através da parede. Corrigir.",
       "item": "Corrigir: hoje o jogador consegue atirar através da parede.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -529,7 +529,7 @@
       "titulo": "Opção para destravar o boneco quando ficar preso",
       "descricao": "Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
       "item": "Opção para destravar o boneco quando ficar preso: Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -601,7 +601,7 @@
       "titulo": "Reduto da praça: correções",
       "descricao": "Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.",
       "item": "Reduto da praça: correções: Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -640,6 +640,15 @@
       "status": "a_fazer",
       "nivel": "menos_urgente",
       "pedido_por": "Henrique"
+    },
+    {
+      "id": 72,
+      "titulo": "Neon do outro jogador dá erro ao trocar de roupa",
+      "descricao": "Quando o outro jogador troca de roupa, o efeito de luz do neon dele dá erro sem parar por até 1 segundo. Tem que corrigir para a troca acontecer sem erro e o neon continuar aceso normalmente.",
+      "item": "Neon do outro jogador dá erro ao trocar de roupa: Quando o outro jogador troca de roupa, o efeito de luz do neon dele dá erro sem parar por até 1 segundo. Tem que corrigir para a troca acontecer sem erro e o neon continuar aceso normalmente.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
     }
   ]
 }
