@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T05:48:00-03:00. Total de itens: 72.
+Atualizado em 2026-12-21T18:01:00-03:00. Total de itens: 76.
 
 ## A fazer: mais urgente (25)
 
@@ -56,7 +56,12 @@ Atualizado em 2026-12-21T05:48:00-03:00. Total de itens: 72.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (0)
+## Em andamento (4)
+
+- **#73 Pulo da cerca: corpo voa longe e volta de repente.** Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.
+- **#74 Cursor próprio no lugar da setinha do mouse.** Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.
+- **#75 Mira some ao mirar com armas e granada.** Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.
+- **#76 Barco: chegar nos lugares mostrados no mapa e variar mais.** Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.
 
 ## Corrigido, falta testar mais a fundo (14)
 

@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T05:48:00-03:00",
+  "atualizado_em": "2026-12-21T18:01:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -649,6 +649,42 @@
       "status": "a_fazer",
       "nivel": "menos_urgente",
       "pedido_por": "Claude"
+    },
+    {
+      "id": 73,
+      "titulo": "Pulo da cerca: corpo voa longe e volta de repente",
+      "descricao": "Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
+      "item": "Pulo da cerca: corpo voa longe e volta de repente: Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 74,
+      "titulo": "Cursor próprio no lugar da setinha do mouse",
+      "descricao": "Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.",
+      "item": "Cursor próprio no lugar da setinha do mouse: Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 75,
+      "titulo": "Mira some ao mirar com armas e granada",
+      "descricao": "Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.",
+      "item": "Mira some ao mirar com armas e granada: Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 76,
+      "titulo": "Barco: chegar nos lugares mostrados no mapa e variar mais",
+      "descricao": "Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.",
+      "item": "Barco: chegar nos lugares mostrados no mapa e variar mais: Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
     }
   ]
 }
