@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T18:01:00-03:00. Total de itens: 76.
+Atualizado em 2026-12-21T18:23:00-03:00. Total de itens: 86.
 
 ## A fazer: mais urgente (25)
 
@@ -56,14 +56,15 @@ Atualizado em 2026-12-21T18:01:00-03:00. Total de itens: 76.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (4)
+## Em andamento (5)
 
 - **#73 Pulo da cerca: corpo voa longe e volta de repente.** Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.
 - **#74 Cursor próprio no lugar da setinha do mouse.** Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.
 - **#75 Mira some ao mirar com armas e granada.** Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.
 - **#76 Barco: chegar nos lugares mostrados no mapa e variar mais.** Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.
+- **#86 Grupo se separa ao sair de barco direto da cidade.** Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.
 
-## Corrigido, falta testar mais a fundo (14)
+## Corrigido, falta testar mais a fundo (23)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
@@ -79,6 +80,15 @@ Atualizado em 2026-12-21T18:01:00-03:00. Total de itens: 76.
 - **#66 Baú lotado ao fabricar.** Hoje, se o baú está lotado e o jogador fabrica algo, o item vai para o baú mesmo assim e o dinheiro é gasto. A correção faz o jogo informar que o baú está lotado.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 - **#70 Barco: deixar o meu kit já selecionado.** Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.
+- **#77 Drongo: novo personagem com três roupas.** O Drongo passou a ser o personagem do jogador, com três roupas: a padrão, a Alien Invader e a Scavenger. Tem movimentos novos para andar, correr, rolar, pular, usar cobertura, revistar, viajar de barco, cair e reanimar. Os personagens antigos saíram da escolha, sem perder itens, experiência nem Fichas.
+- **#78 Pegada e recarga próprias de cada arma.** Cada arma tem o seu jeito de segurar e a sua recarga: sai a peça certa, entra outra, e o som acompanha.
+- **#79 Efeitos de tiro na cor de cada arma.** Efeitos de tiro novos para cada arma, cada um na cor da arma.
+- **#80 Granada: gesto novo de pegar, tirar o pino e jogar.** O personagem pega a granada, tira o pino e joga. O intervalo entre uma granada e outra agora é de cerca de 2,3 segundos.
+- **#81 Gesto na mão ao usar seringa, Bio-Gel e Histimina.** Aplicar a seringa no aliado, o Bio-Gel e a Histimina agora tem gesto do personagem. O tempo da cura não mudou.
+- **#82 Jogador sem conseguir andar depois de reanimado.** Quem caía no meio de uma ação e era reanimado ficava sem conseguir andar, pular e rolar até voltar à base. Agora os comandos voltam ao normal.
+- **#83 Queda de conexão: não perder abates nem XP.** Quem perdia a conexão no meio da partida perdia os abates e a experiência ganhos na cidade. Agora eles ficam guardados.
+- **#84 Treino inicial: corpo invisível e granada em dobro.** No treino inicial, a seta podia apontar para um corpo que não aparecia, e a granada vinha em dobro. Agora fica só o corpo certo, com uma granada.
+- **#85 Cama e móveis baixos seguravam o tiro.** Cama e outros móveis baixos não seguram mais o tiro em quem está de pé. Quem está em cobertura continua protegido.
 
 ## Concluído (13)
 

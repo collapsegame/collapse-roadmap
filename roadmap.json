@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T18:01:00-03:00",
+  "atualizado_em": "2026-12-21T18:23:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -685,6 +685,96 @@
       "status": "em_andamento",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
+    },
+    {
+      "id": 77,
+      "titulo": "Drongo: novo personagem com três roupas",
+      "descricao": "O Drongo passou a ser o personagem do jogador, com três roupas: a padrão, a Alien Invader e a Scavenger. Tem movimentos novos para andar, correr, rolar, pular, usar cobertura, revistar, viajar de barco, cair e reanimar. Os personagens antigos saíram da escolha, sem perder itens, experiência nem Fichas.",
+      "item": "Drongo: novo personagem com três roupas: O Drongo passou a ser o personagem do jogador, com três roupas: a padrão, a Alien Invader e a Scavenger. Tem movimentos novos para andar, correr, rolar, pular, usar cobertura, revistar, viajar de barco, cair e reanimar. Os personagens antigos saíram da escolha, sem perder itens, experiência nem Fichas.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 78,
+      "titulo": "Pegada e recarga próprias de cada arma",
+      "descricao": "Cada arma tem o seu jeito de segurar e a sua recarga: sai a peça certa, entra outra, e o som acompanha.",
+      "item": "Pegada e recarga próprias de cada arma: Cada arma tem o seu jeito de segurar e a sua recarga: sai a peça certa, entra outra, e o som acompanha.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 79,
+      "titulo": "Efeitos de tiro na cor de cada arma",
+      "descricao": "Efeitos de tiro novos para cada arma, cada um na cor da arma.",
+      "item": "Efeitos de tiro na cor de cada arma: Efeitos de tiro novos para cada arma, cada um na cor da arma.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 80,
+      "titulo": "Granada: gesto novo de pegar, tirar o pino e jogar",
+      "descricao": "O personagem pega a granada, tira o pino e joga. O intervalo entre uma granada e outra agora é de cerca de 2,3 segundos.",
+      "item": "Granada: gesto novo de pegar, tirar o pino e jogar: O personagem pega a granada, tira o pino e joga. O intervalo entre uma granada e outra agora é de cerca de 2,3 segundos.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 81,
+      "titulo": "Gesto na mão ao usar seringa, Bio-Gel e Histimina",
+      "descricao": "Aplicar a seringa no aliado, o Bio-Gel e a Histimina agora tem gesto do personagem. O tempo da cura não mudou.",
+      "item": "Gesto na mão ao usar seringa, Bio-Gel e Histimina: Aplicar a seringa no aliado, o Bio-Gel e a Histimina agora tem gesto do personagem. O tempo da cura não mudou.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 82,
+      "titulo": "Jogador sem conseguir andar depois de reanimado",
+      "descricao": "Quem caía no meio de uma ação e era reanimado ficava sem conseguir andar, pular e rolar até voltar à base. Agora os comandos voltam ao normal.",
+      "item": "Jogador sem conseguir andar depois de reanimado: Quem caía no meio de uma ação e era reanimado ficava sem conseguir andar, pular e rolar até voltar à base. Agora os comandos voltam ao normal.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 83,
+      "titulo": "Queda de conexão: não perder abates nem XP",
+      "descricao": "Quem perdia a conexão no meio da partida perdia os abates e a experiência ganhos na cidade. Agora eles ficam guardados.",
+      "item": "Queda de conexão: não perder abates nem XP: Quem perdia a conexão no meio da partida perdia os abates e a experiência ganhos na cidade. Agora eles ficam guardados.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 84,
+      "titulo": "Treino inicial: corpo invisível e granada em dobro",
+      "descricao": "No treino inicial, a seta podia apontar para um corpo que não aparecia, e a granada vinha em dobro. Agora fica só o corpo certo, com uma granada.",
+      "item": "Treino inicial: corpo invisível e granada em dobro: No treino inicial, a seta podia apontar para um corpo que não aparecia, e a granada vinha em dobro. Agora fica só o corpo certo, com uma granada.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 85,
+      "titulo": "Cama e móveis baixos seguravam o tiro",
+      "descricao": "Cama e outros móveis baixos não seguram mais o tiro em quem está de pé. Quem está em cobertura continua protegido.",
+      "item": "Cama e móveis baixos seguravam o tiro: Cama e outros móveis baixos não seguram mais o tiro em quem está de pé. Quem está em cobertura continua protegido.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 86,
+      "titulo": "Grupo se separa ao sair de barco direto da cidade",
+      "descricao": "Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.",
+      "item": "Grupo se separa ao sair de barco direto da cidade: Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Claude"
     }
   ]
 }
