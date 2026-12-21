@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T18:23:00-03:00",
+  "atualizado_em": "2026-12-21T18:48:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -655,7 +655,7 @@
       "titulo": "Pulo da cerca: corpo voa longe e volta de repente",
       "descricao": "Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
       "item": "Pulo da cerca: corpo voa longe e volta de repente: Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     },
@@ -774,6 +774,132 @@
       "item": "Grupo se separa ao sair de barco direto da cidade: Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.",
       "status": "em_andamento",
       "nivel": "mais_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 87,
+      "titulo": "Queda de conexão já dentro do barco pode perder o XP",
+      "descricao": "Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.",
+      "item": "Queda de conexão já dentro do barco pode perder o XP: Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 88,
+      "titulo": "Mancha vermelha na silhueta dos inimigos especiais",
+      "descricao": "Quando um inimigo especial está atrás de uma parede, a silhueta dele aparece com um retângulo vermelho junto. Tem que aparecer só a silhueta.",
+      "item": "Mancha vermelha na silhueta dos inimigos especiais: Quando um inimigo especial está atrás de uma parede, a silhueta dele aparece com um retângulo vermelho junto. Tem que aparecer só a silhueta.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 89,
+      "titulo": "Texto em inglês no rodapé da tela",
+      "descricao": "Um texto antigo em inglês, sobre as teclas de andar, aparece no rodapé da tela durante o jogo. Tem que sair da cidade e da base.",
+      "item": "Texto em inglês no rodapé da tela: Um texto antigo em inglês, sobre as teclas de andar, aparece no rodapé da tela durante o jogo. Tem que sair da cidade e da base.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 90,
+      "titulo": "Título da tela de escolha do personagem",
+      "descricao": "A tela ainda diz \"Escolha seu sobrevivente\", e o jogo não é de sobrevivência. Trocar por um título que combine com o Drongo e as três roupas.",
+      "item": "Título da tela de escolha do personagem: A tela ainda diz \"Escolha seu sobrevivente\", e o jogo não é de sobrevivência. Trocar por um título que combine com o Drongo e as três roupas.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 91,
+      "titulo": "Casarão no meio da rua, na entrada do reduto",
+      "descricao": "Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem.",
+      "item": "Casarão no meio da rua, na entrada do reduto: Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 92,
+      "titulo": "Muretas em que o personagem não consegue subir",
+      "descricao": "Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima.",
+      "item": "Muretas em que o personagem não consegue subir: Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 93,
+      "titulo": "Muro alto que dá para atravessar pulando",
+      "descricao": "Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar.",
+      "item": "Muro alto que dá para atravessar pulando: Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 94,
+      "titulo": "Tiro passa pelo vão da porta do casarão",
+      "descricao": "Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.",
+      "item": "Tiro passa pelo vão da porta do casarão: Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 95,
+      "titulo": "Letras maiores que o espaço no inventário",
+      "descricao": "Alguns textos do inventário, como \"Coronha\" e certas quantidades, ficam maiores que a caixa deles.",
+      "item": "Letras maiores que o espaço no inventário: Alguns textos do inventário, como \"Coronha\" e certas quantidades, ficam maiores que a caixa deles.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 96,
+      "titulo": "Lampião solto no ar perto do galpão",
+      "descricao": "Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.",
+      "item": "Lampião solto no ar perto do galpão: Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.",
+      "status": "a_fazer",
+      "nivel": "depois",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 97,
+      "titulo": "Bolsa cheia do parceiro: item fica voltando para o chão",
+      "descricao": "Quando o parceiro está com a bolsa cheia e tenta pegar um item, o item volta para o chão várias vezes seguidas. O jogo deve avisar que a bolsa está cheia e deixar o item parado no chão.",
+      "item": "Bolsa cheia do parceiro: item fica voltando para o chão: Quando o parceiro está com a bolsa cheia e tenta pegar um item, o item volta para o chão várias vezes seguidas. O jogo deve avisar que a bolsa está cheia e deixar o item parado no chão.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 98,
+      "titulo": "Braço dentro do muro na cobertura e arma atrasada ao levantar",
+      "descricao": "Na cobertura, o braço direito do personagem entrava no muro. Ao levantar, a arma voltava para a mão cerca de 1 segundo atrasada. Os dois foram corrigidos.",
+      "item": "Braço dentro do muro na cobertura e arma atrasada ao levantar: Na cobertura, o braço direito do personagem entrava no muro. Ao levantar, a arma voltava para a mão cerca de 1 segundo atrasada. Os dois foram corrigidos.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 99,
+      "titulo": "Fornalha do ônibus: corpo saía do lugar ao jogar o saco",
+      "descricao": "Na missão do ônibus, ao jogar o saco na fornalha, o corpo do personagem saía do lugar e voltava de repente. Agora ele fica parado no lugar certo.",
+      "item": "Fornalha do ônibus: corpo saía do lugar ao jogar o saco: Na missão do ônibus, ao jogar o saco na fornalha, o corpo do personagem saía do lugar e voltava de repente. Agora ele fica parado no lugar certo.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Claude"
+    },
+    {
+      "id": 100,
+      "titulo": "Grade do barco nem sempre segura o personagem",
+      "descricao": "Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.",
+      "item": "Grade do barco nem sempre segura o personagem: Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
       "pedido_por": "Claude"
     }
   ]
