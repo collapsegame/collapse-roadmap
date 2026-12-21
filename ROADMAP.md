@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T18:23:00-03:00. Total de itens: 86.
+Atualizado em 2026-12-21T18:26:00-03:00. Total de itens: 97.
 
-## A fazer: mais urgente (25)
+## A fazer: mais urgente (26)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
@@ -29,8 +29,9 @@ Atualizado em 2026-12-21T18:23:00-03:00. Total de itens: 86.
 - **#65 Missão do Davi: tempo das bigornas.** Na missão do Davi, o jogador tem que bater nas bigornas para desbloquear o chefe, mas isso está acontecendo muito rápido: quando o jogador percebe que é só bater na bigorna, ele faz isso bem rápido e acaba eliminando o chefe muito rápido. O certo é que as bigornas demorem um tempo para ficar liberadas, com alguma coisa mostrando o tempo até a bigorna ficar liberada para poder bater nela e continuar.
 - **#68 Bolsa gratuita: permitir destruir.** Hoje a bolsa gratuita só pode ser largada. Tem que permitir destruir a bolsa também.
 - **#69 Orbe escudo equipa no clique duplo com o baú aberto.** Quando o orbe escudo está na mochila e o baú está aberto, ao clicar duas vezes nele, em vez de enviar o item ele está sendo equipado. Tem que corrigir para o clique duplo transferir o item, e não equipar.
+- **#87 Queda de conexão já dentro do barco pode perder o XP.** Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.
 
-## A fazer: menos urgente (15)
+## A fazer: menos urgente (23)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -47,14 +48,24 @@ Atualizado em 2026-12-21T18:23:00-03:00. Total de itens: 86.
 - **#61 Comprar slots para o baú.** Criar um jeito de comprar slots para o baú.
 - **#71 Tempestade mais difícil.** Deixar a tempestade mais difícil, com mais inimigos difíceis e em maior quantidade. Também diminuir a quantidade de barcos.
 - **#72 Neon do outro jogador dá erro ao trocar de roupa.** Quando o outro jogador troca de roupa, o efeito de luz do neon dele dá erro sem parar por até 1 segundo. Tem que corrigir para a troca acontecer sem erro e o neon continuar aceso normalmente.
+- **#88 Mancha vermelha na silhueta dos inimigos especiais.** Quando um inimigo especial está atrás de uma parede, a silhueta dele aparece com um retângulo vermelho junto. Tem que aparecer só a silhueta.
+- **#89 Texto em inglês no rodapé da tela.** Um texto antigo em inglês, sobre as teclas de andar, aparece no rodapé da tela durante o jogo. Tem que sair da cidade e da base.
+- **#90 Título da tela de escolha do personagem.** A tela ainda diz "Escolha seu sobrevivente", e o jogo não é de sobrevivência. Trocar por um título que combine com o Drongo e as três roupas.
+- **#91 Casarão no meio da rua, na entrada do reduto.** Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem.
+- **#92 Muretas em que o personagem não consegue subir.** Em três lugares testados, na casa do centro e no casarão sul, o personagem trava na mureta em vez de passar por cima.
+- **#93 Muro alto que dá para atravessar pulando.** Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar.
+- **#94 Tiro passa pelo vão da porta do casarão.** Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.
+- **#97 Bolsa cheia do parceiro: item fica voltando para o chão.** Quando o parceiro está com a bolsa cheia e tenta pegar um item, o item volta para o chão várias vezes seguidas. O jogo deve avisar que a bolsa está cheia e deixar o item parado no chão.
 
-## A fazer: pode ficar para depois (depende de outras coisas) (5)
+## A fazer: pode ficar para depois (depende de outras coisas) (7)
 
 - **#51 Regiões do mapa com mais drop.** Separar o mapa em regiões onde há chances maiores de drop de certos itens.
 - **#52 Balanceamento de itens lendários.** Balanceamento de itens: tem itens lendários sendo dropados, então precisa ajustar, principalmente itens como vida e escudo.
 - **#53 Mais habilidades, incluindo de longa distância.** Criar mais habilidades, incluindo habilidades de longa distância para atingir o inimigo.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
+- **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
+- **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
 ## Em andamento (5)
 
