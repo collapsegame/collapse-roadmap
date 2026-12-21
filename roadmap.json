@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T01:40:00-03:00",
+  "atualizado_em": "2026-12-21T05:48:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -169,7 +169,7 @@
       "titulo": "Tela de pós-jogo com dados de cada jogador",
       "descricao": "Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.",
       "item": "Corrigir a tela de pós-jogo ao chegar na base principal: hoje a soma de abates parece errada. Abates, XP e os outros dados têm que ser individuais de cada jogador, sem mostrar soma, mostrando quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.",
-      "status": "em_andamento",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },

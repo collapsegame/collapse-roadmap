@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T01:40:00-03:00. Total de itens: 72.
+Atualizado em 2026-12-21T05:48:00-03:00. Total de itens: 72.
 
 ## A fazer: mais urgente (25)
 
@@ -56,14 +56,13 @@ Atualizado em 2026-12-21T01:40:00-03:00. Total de itens: 72.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (1)
+## Em andamento (0)
 
-- **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.
-
-## Corrigido, falta testar mais a fundo (13)
+## Corrigido, falta testar mais a fundo (14)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
+- **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.
 - **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
 - **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
