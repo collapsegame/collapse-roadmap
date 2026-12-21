@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T18:48:00-03:00",
+  "atualizado_em": "2026-12-21T18:50:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -421,7 +421,7 @@
       "titulo": "Posição da mão na empunhadura",
       "descricao": "Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.",
       "item": "Ajustar a posição da mão na empunhadura: está ficando errada em algumas armas e alguns personagens.",
-      "status": "a_fazer",
+      "status": "corrigido_falta_testar",
       "nivel": "menos_urgente",
       "pedido_por": "Henrique"
     },

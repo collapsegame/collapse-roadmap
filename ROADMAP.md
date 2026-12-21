@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T18:48:00-03:00. Total de itens: 100.
+Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
 
 ## A fazer: mais urgente (26)
 
@@ -31,7 +31,7 @@ Atualizado em 2026-12-21T18:48:00-03:00. Total de itens: 100.
 - **#69 Orbe escudo equipa no clique duplo com o baú aberto.** Quando o orbe escudo está na mochila e o baú está aberto, ao clicar duas vezes nele, em vez de enviar o item ele está sendo equipado. Tem que corrigir para o clique duplo transferir o item, e não equipar.
 - **#87 Queda de conexão já dentro do barco pode perder o XP.** Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.
 
-## A fazer: menos urgente (24)
+## A fazer: menos urgente (23)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -42,7 +42,6 @@ Atualizado em 2026-12-21T18:48:00-03:00. Total de itens: 100.
 - **#43 Corrigir "estimina" para "estamina".** Corrigir o nome "estimina" para "estamina".
 - **#44 Mapa para zarpar: o sul fica ilegível.** Quando você aperta para ver o mapa para zarpar, o que está no sul quase não dá para ler, e às vezes desaparece.
 - **#46 Som de caminhada e sons de bolsa balançando.** Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.
-- **#47 Posição da mão na empunhadura.** Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.
 - **#49 Colosso mais poderoso e marcado no mapa.** Criar novas habilidades e modificar o funcionamento do Colosso de uma maneira que deixe ele mais poderoso. E também fazer uma marcação dele no mapa.
 - **#50 Interação com os NPCs.** Melhorar a interação com os NPCs: distribuir onde se veem as missões, onde ele conta a história etc.
 - **#61 Comprar slots para o baú.** Criar um jeito de comprar slots para o baú.
@@ -75,7 +74,7 @@ Atualizado em 2026-12-21T18:48:00-03:00. Total de itens: 100.
 - **#76 Barco: chegar nos lugares mostrados no mapa e variar mais.** Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.
 - **#86 Grupo se separa ao sair de barco direto da cidade.** Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.
 
-## Corrigido, falta testar mais a fundo (26)
+## Corrigido, falta testar mais a fundo (27)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
@@ -84,6 +83,7 @@ Atualizado em 2026-12-21T18:48:00-03:00. Total de itens: 100.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
 - **#27 Tiro atravessa a parede.** Hoje o jogador consegue atirar através da parede. Corrigir.
 - **#42 Inimigo com drone deixa loot.** Quando derruba o inimigo que tem o drone e ele explode, ele tem que deixar loot também. Não pode simplesmente sumir.
+- **#47 Posição da mão na empunhadura.** Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.
 - **#48 Quadro de missões: bloqueadas separadas e com motivo.** O quadro de missões fica bloqueando missões e a pessoa não sabe o motivo. As missões bloqueadas deveriam ficar separadas e explicar por que estão bloqueadas.
 - **#57 Baú da expedição sem conexão com o baú seguro.** O baú da base que fica dentro da expedição não pode ter conexão com o baú seguro que fica na base segura. Já foi corrigido, mas precisa de testes mais profundos.
 - **#59 Opção para destravar o boneco quando ficar preso.** Urgência máxima. Quando o boneco ficar travado, ter uma opção de correção para destravar.
