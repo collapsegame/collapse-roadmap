@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
+Atualizado em 2026-12-22T01:45:00-03:00. Total de itens: 106.
 
 ## A fazer: mais urgente (23)
 
@@ -28,7 +28,7 @@ Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
 - **#69 Orbe escudo equipa no clique duplo com o baú aberto.** Quando o orbe escudo está na mochila e o baú está aberto, ao clicar duas vezes nele, em vez de enviar o item ele está sendo equipado. Tem que corrigir para o clique duplo transferir o item, e não equipar.
 - **#87 Queda de conexão já dentro do barco pode perder o XP.** Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.
 
-## A fazer: menos urgente (23)
+## A fazer: menos urgente (24)
 
 - **#35 Marcações na party e pin no próprio personagem.** Colocar marcações (pin) em cima dos jogadores da party. Além do pin na cabeça dos amigos, o jogador também pode escolher colocar um pin na cabeça do próprio personagem. Isso é escolhido na hora de iniciar a partida, para facilitar a visualização das cores.
 - **#36 Setinha acima ou abaixo em item marcado.** Quando a gente marca um item para a party, ele tem que mostrar um iconezinho, uma setinha, informando se o item está para cima ou para baixo. Às vezes o item é marcado no segundo andar, por exemplo, e o amigo da party não sabe disso.
@@ -53,6 +53,7 @@ Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
 - **#94 Tiro passa pelo vão da porta do casarão.** Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.
 - **#97 Bolsa cheia do parceiro: item fica voltando para o chão.** Quando o parceiro está com a bolsa cheia e tenta pegar um item, o item volta para o chão várias vezes seguidas. O jogo deve avisar que a bolsa está cheia e deixar o item parado no chão.
 - **#100 Grade do barco nem sempre segura o personagem.** Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.
+- **#106 Hologramas acertam todos os inimigos da área.** Hoje a habilidade dos hologramas acerta no máximo 4 inimigos (um holograma em cada). Tem que mudar para acertar todos os inimigos dentro da área da habilidade.
 
 ## A fazer: pode ficar para depois (depende de outras coisas) (7)
 
@@ -64,14 +65,15 @@ Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
 - **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
 - **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
-## Em andamento (4)
+## Em andamento (5)
 
 - **#22 Preencher mais as casas vazias de loot.** Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.
 - **#101 Gesto errado ao arrombar o cofre.** Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.
 - **#102 Desmarcar item marcado para a party.** Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.
 - **#103 Camas e móveis travando os corredores do Casarão Norte.** No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.
+- **#105 Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota.** Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado.
 
-## Corrigido, falta testar mais a fundo (33)
+## Corrigido, falta testar mais a fundo (34)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
@@ -106,6 +108,7 @@ Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
 - **#86 Grupo se separa ao sair de barco direto da cidade.** Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.
 - **#98 Braço dentro do muro na cobertura e arma atrasada ao levantar.** Na cobertura, o braço direito do personagem entrava no muro. Ao levantar, a arma voltava para a mão cerca de 1 segundo atrasada. Os dois foram corrigidos.
 - **#99 Fornalha do ônibus: corpo saía do lugar ao jogar o saco.** Na missão do ônibus, ao jogar o saco na fornalha, o corpo do personagem saía do lugar e voltava de repente. Agora ele fica parado no lugar certo.
+- **#104 Desmontar arma tem que dar Peça de Armas.** Ao desmontar uma arma, ela tem que devolver Peça de Armas junto com os outros materiais. Vale para todas as armas, menos a Vesper (que não desmonta).
 
 ## Concluído (13)
 

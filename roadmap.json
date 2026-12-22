@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-22T01:00:00-03:00",
+  "atualizado_em": "2026-12-22T01:45:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -927,6 +927,33 @@
       "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.",
       "status": "em_andamento",
       "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 104,
+      "titulo": "Desmontar arma tem que dar Peça de Armas",
+      "descricao": "Ao desmontar uma arma, ela tem que devolver Peça de Armas junto com os outros materiais. Vale para todas as armas, menos a Vesper (que não desmonta).",
+      "item": "Desmontar arma tem que dar Peça de Armas: Ao desmontar uma arma, ela tem que devolver Peça de Armas junto com os outros materiais. Vale para todas as armas, menos a Vesper (que não desmonta).",
+      "status": "corrigido_falta_testar",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 105,
+      "titulo": "Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota",
+      "descricao": "Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado.",
+      "item": "Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota: Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 106,
+      "titulo": "Hologramas acertam todos os inimigos da área",
+      "descricao": "Hoje a habilidade dos hologramas acerta no máximo 4 inimigos (um holograma em cada). Tem que mudar para acertar todos os inimigos dentro da área da habilidade.",
+      "item": "Hologramas acertam todos os inimigos da área: Hoje a habilidade dos hologramas acerta no máximo 4 inimigos (um holograma em cada). Tem que mudar para acertar todos os inimigos dentro da área da habilidade.",
+      "status": "a_fazer",
+      "nivel": "menos_urgente",
       "pedido_por": "Henrique"
     }
   ]
