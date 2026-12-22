@@ -1,11 +1,10 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-22T01:45:00-03:00. Total de itens: 106.
+Atualizado em 2026-12-22T03:45:00-03:00. Total de itens: 107.
 
 ## A fazer: mais urgente (23)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
-- **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
 - **#10 Pop-up de convite de amizade na tela de início.** Quando a gente convida alguém para ser amigo, a informação não abre um pop-up na tela do jogador quando ele está na tela de início. Tem que aparecer essa informação na tela de início, assim como aparece quando a gente convida ele para a party quando ele já é amigo.
 - **#11 Bug visual da arma de raio.** Bug visual das armas: a arma de raio só aparece para o jogador que está com ela equipada e atirando. Quem atira vê os raios saindo da arma e pegando nos inimigos, mas para os outros jogadores isso não aparece.
@@ -27,6 +26,7 @@ Atualizado em 2026-12-22T01:45:00-03:00. Total de itens: 106.
 - **#68 Bolsa gratuita: permitir destruir.** Hoje a bolsa gratuita só pode ser largada. Tem que permitir destruir a bolsa também.
 - **#69 Orbe escudo equipa no clique duplo com o baú aberto.** Quando o orbe escudo está na mochila e o baú está aberto, ao clicar duas vezes nele, em vez de enviar o item ele está sendo equipado. Tem que corrigir para o clique duplo transferir o item, e não equipar.
 - **#87 Queda de conexão já dentro do barco pode perder o XP.** Se a conexão cair quando o jogador já está sentado no barco para voltar, a experiência da partida ainda pode se perder. Tem que ficar guardada, como já acontece na cidade.
+- **#107 Missões fortes sempre disponíveis, item único garantido só na primeira vez.** As missões mais fortes (chefes, como o Davi e o Colosso) não podem ser de uma vez só: têm que ficar sempre disponíveis para fazer de novo. Nas que dão item único, a primeira vez garante o item; nas outras vezes o item tem uma chance reduzida de cair.
 
 ## A fazer: menos urgente (24)
 
@@ -65,8 +65,9 @@ Atualizado em 2026-12-22T01:45:00-03:00. Total de itens: 106.
 - **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
 - **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
-## Em andamento (5)
+## Em andamento (6)
 
+- **#5 Missão do ônibus da Rua 15.** Melhorias aprovadas pelo dono em 22/12. Inimigos não nascem mais em cima do jogador, principalmente na ponte, onde apareciam de repente e matavam: ninguém nasce, sobe da água ou pula na ponte a menos de 20 m de um jogador. Vários jogadores consertam a ponte com tábuas ao mesmo tempo. Subir no ônibus pulando com Espaço. Caixas das paradas: 4 a 5 por parada, sempre cheias, com os 7 tipos de munição, granadas e curas. No fim da linha caem 15 caixas cheias, com chance de arma especial e de esquema. Prêmio de cada jogador: 1 arma comum, 2 armas especiais e 2 esquemas garantidos, com chance maior de lendária. O tempo entre as hordas continua o mesmo.
 - **#22 Preencher mais as casas vazias de loot.** Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.
 - **#101 Gesto errado ao arrombar o cofre.** Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.
 - **#102 Desmarcar item marcado para a party.** Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.

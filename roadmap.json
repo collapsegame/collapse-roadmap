@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-22T01:45:00-03:00",
+  "atualizado_em": "2026-12-22T03:45:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -41,9 +41,9 @@
     {
       "id": 5,
       "titulo": "Missão do ônibus da Rua 15",
-      "descricao": "Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.",
-      "item": "Missão do ônibus da Rua 15: rever o tempo entre uma wave de horda e outra. Depois de analisar, aumentar um pouco esse tempo. Também colocar um kit de reparo para o jogador poder consertar o ônibus. No trecho em que os jogadores consertam a ponte com madeiras, permitir que vários façam o reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem só algumas munições; precisa cair todo tipo de munição e de granada, em quantidade abundante. Para subir no ônibus, hoje é preciso apertar E; o certo é apertar espaço e pular normalmente.",
-      "status": "a_fazer",
+      "descricao": "Melhorias aprovadas pelo dono em 22/12. Inimigos não nascem mais em cima do jogador, principalmente na ponte, onde apareciam de repente e matavam: ninguém nasce, sobe da água ou pula na ponte a menos de 20 m de um jogador. Vários jogadores consertam a ponte com tábuas ao mesmo tempo. Subir no ônibus pulando com Espaço. Caixas das paradas: 4 a 5 por parada, sempre cheias, com os 7 tipos de munição, granadas e curas. No fim da linha caem 15 caixas cheias, com chance de arma especial e de esquema. Prêmio de cada jogador: 1 arma comum, 2 armas especiais e 2 esquemas garantidos, com chance maior de lendária. O tempo entre as hordas continua o mesmo.",
+      "item": "Missão do ônibus da Rua 15: Melhorias aprovadas pelo dono em 22/12. Inimigos não nascem mais em cima do jogador, principalmente na ponte, onde apareciam de repente e matavam: ninguém nasce, sobe da água ou pula na ponte a menos de 20 m de um jogador. Vários jogadores consertam a ponte com tábuas ao mesmo tempo. Subir no ônibus pulando com Espaço. Caixas das paradas: 4 a 5 por parada, sempre cheias, com os 7 tipos de munição, granadas e curas. No fim da linha caem 15 caixas cheias, com chance de arma especial e de esquema. Prêmio de cada jogador: 1 arma comum, 2 armas especiais e 2 esquemas garantidos, com chance maior de lendária. O tempo entre as hordas continua o mesmo.",
+      "status": "em_andamento",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     },
@@ -954,6 +954,15 @@
       "item": "Hologramas acertam todos os inimigos da área: Hoje a habilidade dos hologramas acerta no máximo 4 inimigos (um holograma em cada). Tem que mudar para acertar todos os inimigos dentro da área da habilidade.",
       "status": "a_fazer",
       "nivel": "menos_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 107,
+      "titulo": "Missões fortes sempre disponíveis, item único garantido só na primeira vez",
+      "descricao": "As missões mais fortes (chefes, como o Davi e o Colosso) não podem ser de uma vez só: têm que ficar sempre disponíveis para fazer de novo. Nas que dão item único, a primeira vez garante o item; nas outras vezes o item tem uma chance reduzida de cair.",
+      "item": "Missões fortes sempre disponíveis, item único garantido só na primeira vez: As missões mais fortes (chefes, como o Davi e o Colosso) não podem ser de uma vez só: têm que ficar sempre disponíveis para fazer de novo. Nas que dão item único, a primeira vez garante o item; nas outras vezes o item tem uma chance reduzida de cair.",
+      "status": "a_fazer",
+      "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     }
   ]
