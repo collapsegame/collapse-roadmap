@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-22T00:20:00-03:00",
+  "atualizado_em": "2026-12-22T01:00:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -194,9 +194,9 @@
     {
       "id": 22,
       "titulo": "Preencher mais as casas vazias de loot",
-      "descricao": "Tem muita casa vazia, sem nada para lootear dentro. Precisa preencher mais.",
-      "item": "Preencher mais as casas: tem muita casa vazia, sem nada para lootear dentro.",
-      "status": "a_fazer",
+      "descricao": "Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
+      "item": "Preencher mais as casas vazias de loot: Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
+      "status": "em_andamento",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     },
@@ -907,6 +907,24 @@
       "titulo": "Gesto errado ao arrombar o cofre",
       "descricao": "Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
       "item": "Gesto errado ao arrombar o cofre: Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 102,
+      "titulo": "Desmarcar item marcado para a party",
+      "descricao": "Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.",
+      "item": "Desmarcar item marcado para a party: Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 103,
+      "titulo": "Camas e móveis travando os corredores do Casarão Norte",
+      "descricao": "No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.",
+      "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.",
       "status": "em_andamento",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"

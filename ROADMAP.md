@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-22T00:20:00-03:00. Total de itens: 101.
+Atualizado em 2026-12-22T01:00:00-03:00. Total de itens: 103.
 
-## A fazer: mais urgente (24)
+## A fazer: mais urgente (23)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
@@ -14,7 +14,6 @@ Atualizado em 2026-12-22T00:20:00-03:00. Total de itens: 101.
 - **#17 Granada de som.** Criar uma granada de som, para poder chamar os inimigos para outros lugares.
 - **#20 Bases de outros players.** Verificar por que as bases de outros players, mesmo depois de destruídas, continuam lá quando o jogo é fechado e aberto. Verificar também por que não é possível destruir a base de um player que não está mais no jogo. E, se o jogador não é da party, a base feita por ele nem deveria abrir para mim. É tudo no mesmo item.
 - **#21 Casas sem nivelamento correto.** Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação.
-- **#22 Preencher mais as casas vazias de loot.** Tem muita casa vazia, sem nada para lootear dentro. Precisa preencher mais.
 - **#24 Itens 3D: munição média e pesada, célula de recarga.** Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição.
 - **#25 Atualização semanal no Discord.** Criar um sistema que atualize o Discord semanalmente com todas as novidades: tudo o que é corrigido e também onde foram identificadas melhorias.
 - **#28 Buffar a sniper.** Buffar a sniper.
@@ -65,9 +64,12 @@ Atualizado em 2026-12-22T00:20:00-03:00. Total de itens: 101.
 - **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
 - **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
-## Em andamento (1)
+## Em andamento (4)
 
+- **#22 Preencher mais as casas vazias de loot.** Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.
 - **#101 Gesto errado ao arrombar o cofre.** Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.
+- **#102 Desmarcar item marcado para a party.** Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.
+- **#103 Camas e móveis travando os corredores do Casarão Norte.** No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.
 
 ## Corrigido, falta testar mais a fundo (33)
 
