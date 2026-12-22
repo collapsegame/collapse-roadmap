@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-21T23:45:00-03:00",
+  "atualizado_em": "2026-12-22T00:20:00-03:00",
   "itens": [
     {
       "id": 1,
@@ -106,7 +106,7 @@
       "titulo": "Bug das animações (só com o Drogo)",
       "descricao": "Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.",
       "item": "Bug visual das animações (como abrir um armário): aparentemente só aparecem para o próprio jogador, e só funcionam quando o personagem escolhido é o Drogo.",
-      "status": "a_fazer",
+      "status": "corrigido_falta_testar",
       "nivel": "mais_urgente",
       "pedido_por": "Henrique"
     },
@@ -901,6 +901,15 @@
       "status": "a_fazer",
       "nivel": "menos_urgente",
       "pedido_por": "Claude"
+    },
+    {
+      "id": 101,
+      "titulo": "Gesto errado ao arrombar o cofre",
+      "descricao": "Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
+      "item": "Gesto errado ao arrombar o cofre: Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
+      "status": "em_andamento",
+      "nivel": "mais_urgente",
+      "pedido_por": "Henrique"
     }
   ]
 }

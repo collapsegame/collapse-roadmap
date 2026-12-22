@@ -1,15 +1,14 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T23:45:00-03:00. Total de itens: 100.
+Atualizado em 2026-12-22T00:20:00-03:00. Total de itens: 101.
 
-## A fazer: mais urgente (25)
+## A fazer: mais urgente (24)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
 - **#10 Pop-up de convite de amizade na tela de início.** Quando a gente convida alguém para ser amigo, a informação não abre um pop-up na tela do jogador quando ele está na tela de início. Tem que aparecer essa informação na tela de início, assim como aparece quando a gente convida ele para a party quando ele já é amigo.
 - **#11 Bug visual da arma de raio.** Bug visual das armas: a arma de raio só aparece para o jogador que está com ela equipada e atirando. Quem atira vê os raios saindo da arma e pegando nos inimigos, mas para os outros jogadores isso não aparece.
-- **#12 Bug das animações (só com o Drogo).** Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.
 - **#13 Som do cofre às vezes não sai.** Problema no áudio da abertura do cofre: às vezes o som sai, às vezes não.
 - **#14 Filtros nas legendas do mapa.** Colocar filtros nas legendas do mapa. Por exemplo, o jogador só quer ver a missão, ou só onde estão os barquinhos que estão saindo, ou os barquinhos que estão disponíveis. Tem que ter esses filtros de legenda.
 - **#17 Granada de som.** Criar uma granada de som, para poder chamar os inimigos para outros lugares.
@@ -66,12 +65,15 @@ Atualizado em 2026-12-21T23:45:00-03:00. Total de itens: 100.
 - **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
 - **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
-## Em andamento (0)
+## Em andamento (1)
 
-## Corrigido, falta testar mais a fundo (32)
+- **#101 Gesto errado ao arrombar o cofre.** Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.
+
+## Corrigido, falta testar mais a fundo (33)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
+- **#12 Bug das animações (só com o Drogo).** Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.
 - **#15 Seleção de skin com personagens de fora.** Na hora de selecionar a skin dos personagens, tem personagem que está ficando de fora e não tem como visualizar.
 - **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.
 - **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
