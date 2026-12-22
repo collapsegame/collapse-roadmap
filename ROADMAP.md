@@ -1,8 +1,8 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
+Atualizado em 2026-12-21T23:45:00-03:00. Total de itens: 100.
 
-## A fazer: mais urgente (26)
+## A fazer: mais urgente (25)
 
 - **#2 Início de partida na party.** Hoje o jogo depende de todos os jogadores chegarem perto do barco e apertarem a tecla E para todos irem para o mesmo lugar. O correto é o dono da party decidir para onde quer ir. Todos os amigos da party que estiverem na base vão automaticamente, estando perto do navio ou não. Se eles estiverem na expedição, aí todos precisam estar próximos do navio.
 - **#5 Missão do ônibus da Rua 15.** Rever o tempo entre uma wave de horda e outra; depois de analisar, aumentar um pouquinho o tempo entre uma horda e outra. Colocar um kit de reparo no ônibus para o jogador poder reparar. No trecho em que os jogadores têm que consertar a ponte com madeiras, permitir que façam esse reparo ao mesmo tempo. Corrigir os drops durante a missão: hoje caem algumas munições, mas não todo tipo; precisa cair todo tipo de munição e todo tipo de granada, em quantidade abundante. Para subir no ônibus hoje é preciso apertar a letra E; o certo é apertar espaço e pular normal.
@@ -12,7 +12,6 @@ Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
 - **#12 Bug das animações (só com o Drogo).** Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.
 - **#13 Som do cofre às vezes não sai.** Problema no áudio da abertura do cofre: às vezes o som sai, às vezes não.
 - **#14 Filtros nas legendas do mapa.** Colocar filtros nas legendas do mapa. Por exemplo, o jogador só quer ver a missão, ou só onde estão os barquinhos que estão saindo, ou os barquinhos que estão disponíveis. Tem que ter esses filtros de legenda.
-- **#15 Seleção de skin com personagens de fora.** Na hora de selecionar a skin dos personagens, tem personagem que está ficando de fora e não tem como visualizar.
 - **#17 Granada de som.** Criar uma granada de som, para poder chamar os inimigos para outros lugares.
 - **#20 Bases de outros players.** Verificar por que as bases de outros players, mesmo depois de destruídas, continuam lá quando o jogo é fechado e aberto. Verificar também por que não é possível destruir a base de um player que não está mais no jogo. E, se o jogador não é da party, a base feita por ele nem deveria abrir para mim. É tudo no mesmo item.
 - **#21 Casas sem nivelamento correto.** Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação.
@@ -67,17 +66,13 @@ Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
 - **#95 Letras maiores que o espaço no inventário.** Alguns textos do inventário, como "Coronha" e certas quantidades, ficam maiores que a caixa deles.
 - **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
-## Em andamento (4)
+## Em andamento (0)
 
-- **#74 Cursor próprio no lugar da setinha do mouse.** Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.
-- **#75 Mira some ao mirar com armas e granada.** Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.
-- **#76 Barco: chegar nos lugares mostrados no mapa e variar mais.** Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.
-- **#86 Grupo se separa ao sair de barco direto da cidade.** Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.
-
-## Corrigido, falta testar mais a fundo (27)
+## Corrigido, falta testar mais a fundo (32)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#8 Dicas e dificuldade nas missões.** Colocar dicas nas missões: cada missão tem que ter uma informação sobre o nível de dificuldade dela e dicas sobre como concluir ela da melhor forma.
+- **#15 Seleção de skin com personagens de fora.** Na hora de selecionar a skin dos personagens, tem personagem que está ficando de fora e não tem como visualizar.
 - **#19 Tela de pós-jogo com dados de cada jogador.** Corrigir a tela de pós-jogo quando você chega na base principal. Hoje ela mostra quantos matou, mas parece que a soma está errada. Quantos matou, quanto XP conseguiu e os outros dados têm que ser individuais de cada jogador: não mostrar soma, e sim quanto cada um conseguiu. Reaberto em 20/12: numa partida em dupla, o placar mostrou 245 abates para os dois e +0 de XP para o parceiro, que tinha ganhado XP.
 - **#23 Item some em corpo ou armário.** Quando você looteia algo (um corpo, um armário ou qualquer coisa) e joga um item seu para dentro desse corpo ou armário, ao fechar e abrir de novo o item some.
 - **#26 Drone: atirar mais perto, não atravessar paredes e deixar loot.** O drone precisa ficar mais próximo para atirar; hoje ele consegue atirar mesmo de mais longe. Também precisa ser corrigido porque está passando por dentro de paredes e às vezes até dentro da terra. O drone também tem que ser looteável: hoje ele cai, explode e some; o certo é cair e ficar no chão para o jogador revistar, como os outros inimigos.
@@ -92,6 +87,9 @@ Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
 - **#67 Reduto da praça: correções.** Acertar o reduto da praça depois do teste jogando. Encostar as casas no chão, sem nada voando. Arrumar as portas que barram o jogador. Tirar a parede invisível que prende o jogador dentro de uma construção. Tirar o prédio que estava por cima de outro. Tirar a terra que entra pelo piso das casas. Mobiliar por dentro. Corrigir o som de água ao pisar no concreto. Trocar as texturas estranhas. Colocar hologramas e coisas acesas. Depois, atualizar a foto do mapa e testar com o servidor.
 - **#70 Barco: deixar o meu kit já selecionado.** Ao apertar no barco para iniciar a partida, hoje o jogo deixa o kit gratuito pré-selecionado. O certo é vir selecionado o kit do próprio jogador (o meu kit), se ele tiver um. O kit gratuito só deve vir selecionado para quem não tiver kit.
 - **#73 Pulo da cerca: corpo voa longe e volta de repente.** Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.
+- **#74 Cursor próprio no lugar da setinha do mouse.** Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.
+- **#75 Mira some ao mirar com armas e granada.** Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.
+- **#76 Barco: chegar nos lugares mostrados no mapa e variar mais.** Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.
 - **#77 Drongo: novo personagem com três roupas.** O Drongo passou a ser o personagem do jogador, com três roupas: a padrão, a Alien Invader e a Scavenger. Tem movimentos novos para andar, correr, rolar, pular, usar cobertura, revistar, viajar de barco, cair e reanimar. Os personagens antigos saíram da escolha, sem perder itens, experiência nem Fichas.
 - **#78 Pegada e recarga próprias de cada arma.** Cada arma tem o seu jeito de segurar e a sua recarga: sai a peça certa, entra outra, e o som acompanha.
 - **#79 Efeitos de tiro na cor de cada arma.** Efeitos de tiro novos para cada arma, cada um na cor da arma.
@@ -101,6 +99,7 @@ Atualizado em 2026-12-21T18:50:00-03:00. Total de itens: 100.
 - **#83 Queda de conexão: não perder abates nem XP.** Quem perdia a conexão no meio da partida perdia os abates e a experiência ganhos na cidade. Agora eles ficam guardados.
 - **#84 Treino inicial: corpo invisível e granada em dobro.** No treino inicial, a seta podia apontar para um corpo que não aparecia, e a granada vinha em dobro. Agora fica só o corpo certo, com uma granada.
 - **#85 Cama e móveis baixos seguravam o tiro.** Cama e outros móveis baixos não seguram mais o tiro em quem está de pé. Quem está em cobertura continua protegido.
+- **#86 Grupo se separa ao sair de barco direto da cidade.** Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.
 - **#98 Braço dentro do muro na cobertura e arma atrasada ao levantar.** Na cobertura, o braço direito do personagem entrava no muro. Ao levantar, a arma voltava para a mão cerca de 1 segundo atrasada. Os dois foram corrigidos.
 - **#99 Fornalha do ônibus: corpo saía do lugar ao jogar o saco.** Na missão do ônibus, ao jogar o saco na fornalha, o corpo do personagem saía do lugar e voltava de repente. Agora ele fica parado no lugar certo.
 
