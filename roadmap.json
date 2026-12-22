@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-22T03:45:00-03:00",
+  "atualizado_em": "2026-12-22T15:07:53-03:00",
   "itens": [
     {
       "id": 1,
@@ -41,10 +41,10 @@
     {
       "id": 5,
       "titulo": "Missão do ônibus da Rua 15",
-      "descricao": "Melhorias aprovadas pelo dono em 22/12. Inimigos não nascem mais em cima do jogador, principalmente na ponte, onde apareciam de repente e matavam: ninguém nasce, sobe da água ou pula na ponte a menos de 20 m de um jogador. Vários jogadores consertam a ponte com tábuas ao mesmo tempo. Subir no ônibus pulando com Espaço. Caixas das paradas: 4 a 5 por parada, sempre cheias, com os 7 tipos de munição, granadas e curas. No fim da linha caem 15 caixas cheias, com chance de arma especial e de esquema. Prêmio de cada jogador: 1 arma comum, 2 armas especiais e 2 esquemas garantidos, com chance maior de lendária. O tempo entre as hordas continua o mesmo.",
-      "item": "Missão do ônibus da Rua 15: Melhorias aprovadas pelo dono em 22/12. Inimigos não nascem mais em cima do jogador, principalmente na ponte, onde apareciam de repente e matavam: ninguém nasce, sobe da água ou pula na ponte a menos de 20 m de um jogador. Vários jogadores consertam a ponte com tábuas ao mesmo tempo. Subir no ônibus pulando com Espaço. Caixas das paradas: 4 a 5 por parada, sempre cheias, com os 7 tipos de munição, granadas e curas. No fim da linha caem 15 caixas cheias, com chance de arma especial e de esquema. Prêmio de cada jogador: 1 arma comum, 2 armas especiais e 2 esquemas garantidos, com chance maior de lendária. O tempo entre as hordas continua o mesmo.",
-      "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "descricao": "Aprovado pelo dono em 22/12 (página com os gráficos: https://claude.ai/artifact/Avrj4DQpUUyvtvxcJmDn6a). Hordas: CONTINUA a cada 6 segundos (dono desistiu dos 12). SEM kit de reparo no ônibus (dono desistiu). 0) Inimigos nascendo EM CIMA do jogador, principalmente na ponte, onde aparecem de repente e já matam: nenhum inimigo pode nascer, subir da água ou saltar para a ponte a menos de 20 m de um jogador nem na vista dele. 1) Ponte: vários jogadores consertam com as tábuas ao mesmo tempo. 2) Subir no ônibus pulando com Espaço, não com E. 3) Caixas das paradas: 4 a 5 por parada (antes 2 a 3), com o DOBRO de itens e sempre 100% cheias: os 7 tipos de munição SEMPRE (leve 120-240, média 80-160, cartucho 32-64, pesada 24-48, especial 6-12, Célula de Carga 6-12, Combustível 6-12), 2 a 4 granadas, curas/escudo/peças sempre. 4) Fim da linha: 15 caixas em volta do ônibus, 100% cheias no mesmo padrão (os 7 tipos de munição), cada uma com 25% de arma especial e 25% de esquema (do grupo: quem abrir primeiro leva). 5) Prêmio de CADA jogador (aumentar o espaço das caixas do ônibus): 1 arma comum garantida (Agressor Industrial, Enxame S-12, Carniceiro C2, Jupiter); 2 armas especiais garantidas, cada sorteio lendária 25% (Coração da Caldeira, Trovão de Latão), épica 40% (Moinho Ciano, Tormenta de Cobre, Fornalha), rara 35% (Agressor da Matilha, Carniceiro Uivo, Ferrolho Gêmeo, Corisco, Vespeiro); 2 esquemas garantidos, cada um simples 60% (Corisco, Ferrolho, Vespeiro), médio 30% (Tormenta, Fornalha), raro 10% (Coração, Trovão); granadas 100%; continuam garantidos Fichas 250-400, 2 pilhas de munição, Ampolas, materiais e a Placa. Chances: chip 10%, Titã-X 20%, Faraday 25%, munição especial 50%, mochila 50%, Quitina 50%, seringa 50%, material raro 60%, Tônico Rubro 60%, acessório 70%, Bio-Gel 80%. Média por missão: 1 jogador 7 armas e 6 esquemas; 4 jogadores 17 armas e 12 esquemas.",
+      "item": "Missão do ônibus da Rua 15: Aprovado pelo dono em 22/12 (página com os gráficos: https://claude.ai/artifact/Avrj4DQpUUyvtvxcJmDn6a). Hordas: CONTINUA a cada 6 segundos (dono desistiu dos 12). SEM kit de reparo no ônibus (dono desistiu). 0) Inimigos nascendo EM CIMA do jogador, principalmente na ponte, onde aparecem de repente e já matam: nenhum inimigo pode nascer, subir da água ou saltar para a ponte a menos de 20 m de um jogador nem na vista dele. 1) Ponte: vários jogadores consertam com as tábuas ao mesmo tempo. 2) Subir no ônibus pulando com Espaço, não com E. 3) Caixas das paradas: 4 a 5 por parada (antes 2 a 3), com o DOBRO de itens e sempre 100% cheias: os 7 tipos de munição SEMPRE (leve 120-240, média 80-160, cartucho 32-64, pesada 24-48, especial 6-12, Célula de Carga 6-12, Combustível 6-12), 2 a 4 granadas, curas/escudo/peças sempre. 4) Fim da linha: 15 caixas em volta do ônibus, 100% cheias no mesmo padrão (os 7 tipos de munição), cada uma com 25% de arma especial e 25% de esquema (do grupo: quem abrir primeiro leva). 5) Prêmio de CADA jogador (aumentar o espaço das caixas do ônibus): 1 arma comum garantida (Agressor Industrial, Enxame S-12, Carniceiro C2, Jupiter); 2 armas especiais garantidas, cada sorteio lendária 25% (Coração da Caldeira, Trovão de Latão), épica 40% (Moinho Ciano, Tormenta de Cobre, Fornalha), rara 35% (Agressor da Matilha, Carniceiro Uivo, Ferrolho Gêmeo, Corisco, Vespeiro); 2 esquemas garantidos, cada um simples 60% (Corisco, Ferrolho, Vespeiro), médio 30% (Tormenta, Fornalha), raro 10% (Coração, Trovão); granadas 100%; continuam garantidos Fichas 250-400, 2 pilhas de munição, Ampolas, materiais e a Placa. Chances: chip 10%, Titã-X 20%, Faraday 25%, munição especial 50%, mochila 50%, Quitina 50%, seringa 50%, material raro 60%, Tônico Rubro 60%, acessório 70%, Bio-Gel 80%. Média por missão: 1 jogador 7 armas e 6 esquemas; 4 jogadores 17 armas e 12 esquemas.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -107,7 +107,7 @@
       "descricao": "Bug da animação, por exemplo a de abrir um armário: aparentemente só aparece para o próprio jogador, e só funciona quando o personagem escolhido é o Drogo.",
       "item": "Bug visual das animações (como abrir um armário): aparentemente só aparecem para o próprio jogador, e só funcionam quando o personagem escolhido é o Drogo.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -134,7 +134,7 @@
       "descricao": "Na hora de selecionar a skin dos personagens, tem personagem que está ficando de fora e não tem como visualizar.",
       "item": "Seleção de skin dos personagens: tem personagem ficando de fora e não dá para visualizar.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -197,7 +197,7 @@
       "descricao": "Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
       "item": "Preencher mais as casas vazias de loot: Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
       "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -422,7 +422,7 @@
       "descricao": "Ajustar a posição da mão na empunhadura, que está ficando errada em algumas armas e alguns personagens.",
       "item": "Ajustar a posição da mão na empunhadura: está ficando errada em algumas armas e alguns personagens.",
       "status": "corrigido_falta_testar",
-      "nivel": "menos_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -656,7 +656,7 @@
       "descricao": "Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
       "item": "Pulo da cerca: corpo voa longe e volta de repente: Ao pular uma cerca ou outro obstáculo, o corpo do personagem voa vários metros além do lugar certo e volta de repente, com a arma solta. Tem que cair direto do outro lado, com a arma no lugar, para o jogador e para o parceiro.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -665,7 +665,7 @@
       "descricao": "Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.",
       "item": "Cursor próprio no lugar da setinha do mouse: Sem puxar a mira: no campo vazio aparece um cursor do Collapse, de latão com ciano; em cima de um inimigo, com arma na mão, aparece a mira da arma; em cima de algo para investigar, abrir ou pegar, aparece uma mãozinha. Puxando a mira, aparece a mira completa da arma. Nos menus, o cursor reage aos botões e ao clique.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -674,7 +674,7 @@
       "descricao": "Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.",
       "item": "Mira some ao mirar com armas e granada: Às vezes o jogador puxa a mira e ela não aparece na tela. Acontece com várias armas, com a Vesper e com a granada. A mira tem que aparecer sempre, com qualquer arma e em qualquer lugar.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -683,7 +683,7 @@
       "descricao": "Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.",
       "item": "Barco: chegar nos lugares mostrados no mapa e variar mais: Na hora de zarpar, o mapa mostra vários lugares onde o barco pode chegar, mas ele não chega em alguns deles. O barco também parece ir sempre aos mesmos lugares. Tem que chegar de verdade em todos os pontos mostrados e variar mais.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -773,7 +773,7 @@
       "descricao": "Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.",
       "item": "Grupo se separa ao sair de barco direto da cidade: Quem recomeça de barco direto da cidade, sem passar pela base, podia chegar a um lugar diferente do resto do grupo. O grupo inteiro tem que chegar ao mesmo ponto.",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
@@ -905,28 +905,28 @@
     {
       "id": 101,
       "titulo": "Gesto errado ao arrombar o cofre",
-      "descricao": "Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
-      "item": "Gesto errado ao arrombar o cofre: Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo.",
-      "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "descricao": "Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo. 22/12: o gesto voltou a ser ajoelhado de frente para a porta, com a mão na roda, tanto para quem abre quanto na tela do parceiro. Instalado e provado com dois jogos, sem falhas; falta o Play do dono.",
+      "item": "Gesto errado ao arrombar o cofre: Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo. 22/12: o gesto voltou a ser ajoelhado de frente para a porta, com a mão na roda, tanto para quem abre quanto na tela do parceiro. Instalado e provado com dois jogos, sem falhas; falta o Play do dono.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
       "id": 102,
       "titulo": "Desmarcar item marcado para a party",
-      "descricao": "Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.",
-      "item": "Desmarcar item marcado para a party: Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar.",
-      "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "descricao": "Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar. 22/12: as duas formas funcionam; o menu abre colado na marca, inteiro na tela, fora do minimapa e da barra, e fecha ao desmarcar. Instalado e provado (107 certos e 0 falhas, mais 89/0 de regressão, 16 fotos); falta o Play do dono.",
+      "item": "Desmarcar item marcado para a party: Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar. 22/12: as duas formas funcionam; o menu abre colado na marca, inteiro na tela, fora do minimapa e da barra, e fecha ao desmarcar. Instalado e provado (107 certos e 0 falhas, mais 89/0 de regressão, 16 fotos); falta o Play do dono.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
       "id": 103,
       "titulo": "Camas e móveis travando os corredores do Casarão Norte",
-      "descricao": "No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.",
-      "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres.",
-      "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "descricao": "No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono.",
+      "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -935,16 +935,16 @@
       "descricao": "Ao desmontar uma arma, ela tem que devolver Peça de Armas junto com os outros materiais. Vale para todas as armas, menos a Vesper (que não desmonta).",
       "item": "Desmontar arma tem que dar Peça de Armas: Ao desmontar uma arma, ela tem que devolver Peça de Armas junto com os outros materiais. Vale para todas as armas, menos a Vesper (que não desmonta).",
       "status": "corrigido_falta_testar",
-      "nivel": "mais_urgente",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
       "id": 105,
       "titulo": "Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota",
-      "descricao": "Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado.",
-      "item": "Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota: Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado.",
-      "status": "em_andamento",
-      "nivel": "mais_urgente",
+      "descricao": "Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá, e ele teve que morrer. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado. 22/12: a ponte segura o corpo (50 de 50 travessias, nenhuma queda); a ilhota tem uma faixa rasa para sair a pé; e o DESTRAVAR leva de volta à margem, tanto da ilhota quanto do rio embaixo da ponte. Instalado e provado; falta o Play do dono.",
+      "item": "Cai da ponte do Galpão Oeste no rio e fica preso numa ilhota: Na ponte perto do Galpão industrial Oeste o jogador caiu na água, subiu numa ilhota sem saída e ficou preso. O DESTRAVAR da pausa não tirou ele de lá, e ele teve que morrer. A ponte não pode deixar cair, e quem cair no rio tem que conseguir sair ou ser destravado. 22/12: a ponte segura o corpo (50 de 50 travessias, nenhuma queda); a ilhota tem uma faixa rasa para sair a pé; e o DESTRAVAR leva de volta à margem, tanto da ilhota quanto do rio embaixo da ponte. Instalado e provado; falta o Play do dono.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
