@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-22T15:07:53-03:00",
+  "atualizado_em": "2026-12-22T22:22:43-03:00",
   "itens": [
     {
       "id": 1,
@@ -923,8 +923,8 @@
     {
       "id": 103,
       "titulo": "Camas e móveis travando os corredores do Casarão Norte",
-      "descricao": "No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono.",
-      "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono.",
+      "descricao": "No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono. 22/12 noite: o jogo não apaga mais nenhum móvel ao abrir a partida (antes tirava 8: 1 criado-mudo e 7 peças do galpão); os 8 foram para um lugar livre no mesmo prédio. Instalado e provado (12 certos, 0 falhas); falta o Play do dono.",
+      "item": "Camas e móveis travando os corredores do Casarão Norte: No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono. 22/12 noite: o jogo não apaga mais nenhum móvel ao abrir a partida (antes tirava 8: 1 criado-mudo e 7 peças do galpão); os 8 foram para um lugar livre no mesmo prédio. Instalado e provado (12 certos, 0 falhas); falta o Play do dono.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
