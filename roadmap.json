@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-25T13:45:29-03:00",
+  "atualizado_em": "2026-12-25T19:45:44-03:00",
   "itens": [
     {
       "id": 1,
@@ -212,9 +212,9 @@
     {
       "id": 24,
       "titulo": "Itens 3D: munição, célula de recarga e modelos emprestados",
-      "descricao": "Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição. 24/12, dono: além disso, todo item que usa modelo 3D emprestado ou genérico precisa ganhar modelo próprio. Feito em 24 e 25/12, tudo provado na Unity: 5 modelos próprios (munição média, pesada e cartucho, célula de carga com vidro ciano aceso e combustível em botijão); 5 itens de missão modelados à mão (rádio, caderno, válvula, munição especial e arquivo da Ala 42), com as missões ainda funcionando; 7 materiais de fabricação (parafusos, porcas, ferro-velho, fragmentos de metal, cordas, retalhos de pano e borracha); e o lançador Titã-X com modelo próprio, diferente da Lança, com tanque que sai e volta na recarga. Falta: os outros materiais de fabricação, que ainda usam modelo genérico.",
-      "item": "Itens 3D: munição, célula de recarga e modelos emprestados: Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição. 24/12, dono: além disso, todo item que usa modelo 3D emprestado ou genérico precisa ganhar modelo próprio. Feito em 24 e 25/12, tudo provado na Unity: 5 modelos próprios (munição média, pesada e cartucho, célula de carga com vidro ciano aceso e combustível em botijão); 5 itens de missão modelados à mão (rádio, caderno, válvula, munição especial e arquivo da Ala 42), com as missões ainda funcionando; 7 materiais de fabricação (parafusos, porcas, ferro-velho, fragmentos de metal, cordas, retalhos de pano e borracha); e o lançador Titã-X com modelo próprio, diferente da Lança, com tanque que sai e volta na recarga. Falta: os outros materiais de fabricação, que ainda usam modelo genérico.",
-      "status": "em_andamento",
+      "descricao": "Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição. 24/12, dono: além disso, todo item que usa modelo 3D emprestado ou genérico precisa ganhar modelo próprio. Feito em 24 e 25/12, tudo provado: 5 modelos próprios (munição média, pesada e cartucho, célula de carga com vidro ciano aceso e combustível); 5 itens de missão modelados à mão (rádio, caderno, válvula, munição especial e arquivo da Ala 42); o lançador Titã-X com modelo próprio; e os 27 materiais de fabricação, cada um com modelo próprio desgastado, parecido com o ícone (engrenagens, molas, placas de aço, ácido, couro, núcleo de caldeira com brasa acesa e outros).",
+      "item": "Itens 3D: munição, célula de recarga e modelos emprestados: Corrigir alguns itens 3D. Na munição média e na pesada, precisa colocar o item 3D. E tem item que nem tem 3D: por exemplo, a célula de recarga não tem o item correto dela e fica parecendo uma munição. 24/12, dono: além disso, todo item que usa modelo 3D emprestado ou genérico precisa ganhar modelo próprio. Feito em 24 e 25/12, tudo provado: 5 modelos próprios (munição média, pesada e cartucho, célula de carga com vidro ciano aceso e combustível); 5 itens de missão modelados à mão (rádio, caderno, válvula, munição especial e arquivo da Ala 42); o lançador Titã-X com modelo próprio; e os 27 materiais de fabricação, cada um com modelo próprio desgastado, parecido com o ícone (engrenagens, molas, placas de aço, ácido, couro, núcleo de caldeira com brasa acesa e outros).",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -302,9 +302,9 @@
     {
       "id": 34,
       "titulo": "Casarão Leste: inimigos infinitos",
-      "descricao": "No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. 25/12, primeira medida: Casarão Norte caiu de 117 para 87 inimigos, com no máximo 45 ativos e a horda acabando; na casa de tijolos o teto de 45 ativos já vale, mas a horda caiu só de 111 para 103, porque ali é uma horda de missão. Corrigido para valer também nela; falta medir de novo. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número.",
-      "item": "Casarão Leste: inimigos infinitos: No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. 25/12, primeira medida: Casarão Norte caiu de 117 para 87 inimigos, com no máximo 45 ativos e a horda acabando; na casa de tijolos o teto de 45 ativos já vale, mas a horda caiu só de 111 para 103, porque ali é uma horda de missão. Corrigido para valer também nela; falta medir de novo. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número.",
-      "status": "em_andamento",
+      "descricao": "No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a quantidade de inimigos chegando em fila na casa de tijolos leste/Reduto e no Casarão Norte. Decisão: cerca de 30% a menos de inimigos nesses dois lugares e no máximo 45 ativos de uma vez ali. 25/12: descobrimos que ali não há uma horda única, e sim dezenas de grupos pequenos, e a redução passou a valer para todos eles. Medido depois da correção: no Reduto, 80 infectados diferentes em 10 minutos (antes 104 a 140); no Casarão Norte, 75 (antes 87 a 127); no máximo 45 ativos, nenhum renascendo e a onda acabando. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número. Medido no jogo de teste, ainda não online.",
+      "item": "Casarão Leste: inimigos infinitos: No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a quantidade de inimigos chegando em fila na casa de tijolos leste/Reduto e no Casarão Norte. Decisão: cerca de 30% a menos de inimigos nesses dois lugares e no máximo 45 ativos de uma vez ali. 25/12: descobrimos que ali não há uma horda única, e sim dezenas de grupos pequenos, e a redução passou a valer para todos eles. Medido depois da correção: no Reduto, 80 infectados diferentes em 10 minutos (antes 104 a 140); no Casarão Norte, 75 (antes 87 a 127); no máximo 45 ativos, nenhum renascendo e a onda acabando. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número. Medido no jogo de teste, ainda não online.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -356,10 +356,10 @@
     {
       "id": 40,
       "titulo": "Som do portão da base da expedição",
-      "descricao": "Ajustar o som da abertura do portão da base da expedição.",
-      "item": "Ajustar o som da abertura do portão da base da expedição.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Ajustar o som da abertura do portão da base da expedição. 25/12: sons próprios de abrir e fechar, com trinco, gemido grave de ferro, correntes, sopro de vapor e batida de chapa. Tocam no portão de correr das casas da base e no portão que o jogador constrói; as portas comuns ficam com o som de antes. Feito com sons que já existiam no jogo. Provado no teste.",
+      "item": "Som do portão da base da expedição: Ajustar o som da abertura do portão da base da expedição. 25/12: sons próprios de abrir e fechar, com trinco, gemido grave de ferro, correntes, sopro de vapor e batida de chapa. Tocam no portão de correr das casas da base e no portão que o jogador constrói; as portas comuns ficam com o som de antes. Feito com sons que já existiam no jogo. Provado no teste.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -410,10 +410,10 @@
     {
       "id": 46,
       "titulo": "Som de caminhada e sons de bolsa balançando",
-      "descricao": "Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.",
-      "item": "Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa, estilo Arc Raiders.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa. 25/12: a causa era que, na base, tudo fora do calçadão contava como terra, e o som da terra parece água. Agora o passo segue o chão de verdade: asfalto e concreto soam pedra, terra soa terra, grama soa grama. Entrou também um som baixo de couro e fivela balançando nos passos, mais forte quanto mais rápido. Provado no teste.",
+      "item": "Som de caminhada e sons de bolsa balançando: Melhorar o som da caminhada: hoje ainda está bugado, por exemplo, caminhando no concreto da rua faz som de água. Também fazer o personagem ter som de coisas balançando, por exemplo o barulhinho de uma bolsa. 25/12: a causa era que, na base, tudo fora do calçadão contava como terra, e o som da terra parece água. Agora o passo segue o chão de verdade: asfalto e concreto soam pedra, terra soa terra, grama soa grama. Entrou também um som baixo de couro e fivela balançando nos passos, mais forte quanto mais rápido. Provado no teste.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Henrique"
     },
     {
@@ -815,10 +815,10 @@
     {
       "id": 91,
       "titulo": "Casarão no meio da rua, na entrada do reduto",
-      "descricao": "Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem.",
-      "item": "Casarão no meio da rua, na entrada do reduto: Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem. 25/12: o casarão mudou para o terreno livre ao lado, de frente para a rua e de costas para a água, e os dois carros destruídos saíram da faixa, junto com a sucata. Nada foi apagado, só mudado de lugar. Provado: a rua ficou livre de ponta a ponta, o personagem andou por ela inteira sem travar e os inimigos passam.",
+      "item": "Casarão no meio da rua, na entrada do reduto: Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem. 25/12: o casarão mudou para o terreno livre ao lado, de frente para a rua e de costas para a água, e os dois carros destruídos saíram da faixa, junto com a sucata. Nada foi apagado, só mudado de lugar. Provado: a rua ficou livre de ponta a ponta, o personagem andou por ela inteira sem travar e os inimigos passam.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
@@ -833,10 +833,10 @@
     {
       "id": 93,
       "titulo": "Muro alto que dá para atravessar pulando",
-      "descricao": "Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar.",
-      "item": "Muro alto que dá para atravessar pulando: Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar. 25/12: testado de novo com o personagem, andando e pulando em 28 pontos do muro, de frente e na diagonal (84 tentativas). O muro segurou em todas. O teste antigo dava alarme falso nas pontas do muro, onde o personagem só dá a volta por fora. Não era defeito, e nada foi mudado.",
+      "item": "Muro alto que dá para atravessar pulando: Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar. 25/12: testado de novo com o personagem, andando e pulando em 28 pontos do muro, de frente e na diagonal (84 tentativas). O muro segurou em todas. O teste antigo dava alarme falso nas pontas do muro, onde o personagem só dá a volta por fora. Não era defeito, e nada foi mudado.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
