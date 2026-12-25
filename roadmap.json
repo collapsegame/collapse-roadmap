@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-24T23:25:37-03:00",
+  "atualizado_em": "2026-12-25T01:45:35-03:00",
   "itens": [
     {
       "id": 1,
@@ -149,8 +149,8 @@
     {
       "id": 17,
       "titulo": "Granada de som",
-      "descricao": "Granada de som. 24/12, feito: granada nova (comum, 1,5% no saque) que apita 12 s no chão e chama os inimigos num raio de 40 m, sem ferir ninguém. Provado na Unity (26/26). Falta: ícone próprio (hoje usa o da fumaça) e o dono ouvir o apito.",
-      "item": "Granada de som: Granada de som. 24/12, feito: granada nova (comum, 1,5% no saque) que apita 12 s no chão e chama os inimigos num raio de 40 m, sem ferir ninguém. Provado na Unity (26/26). Falta: ícone próprio (hoje usa o da fumaça) e o dono ouvir o apito.",
+      "descricao": "Granada de som. 24/12, feito: granada nova (comum, 1,5% no saque) que apita 12 s no chão e chama os inimigos num raio de 40 m, sem ferir ninguém. Provado na Unity (26/26). Depois ganhou modelo próprio: uma sirene de latão steampunk com corneta, grade de alto-falante, mola e manômetro, do mesmo tamanho das outras granadas, na mão, no chão e no arremesso, com ícone novo dourado. Provado na Unity (13/13). Falta o dono ouvir o apito e ver online.",
+      "item": "Granada de som: Granada de som. 24/12, feito: granada nova (comum, 1,5% no saque) que apita 12 s no chão e chama os inimigos num raio de 40 m, sem ferir ninguém. Provado na Unity (26/26). Depois ganhou modelo próprio: uma sirene de latão steampunk com corneta, grade de alto-falante, mola e manômetro, do mesmo tamanho das outras granadas, na mão, no chão e no arremesso, com ícone novo dourado. Provado na Unity (13/13). Falta o dono ouvir o apito e ver online.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -185,8 +185,8 @@
     {
       "id": 21,
       "titulo": "Casas sem nivelamento correto",
-      "descricao": "Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação. 24/12, medido: o personagem entrou de fora até o meio em 45 de 66 construções; as outras são prédios fechados ou quiosques e pontos de ônibus com banco no caminho. As casas ficam entre 24 e 47 cm acima do terreno e as escadas das varandas passam. Decisão: corrigir os pontos que o teste achou (bancos dos quiosques e pontos de ônibus no caminho e as escadas grandes de pedra). Se o dono achar outra casa travando, basta dizer onde.",
-      "item": "Casas sem nivelamento correto: Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação. 24/12, medido: o personagem entrou de fora até o meio em 45 de 66 construções; as outras são prédios fechados ou quiosques e pontos de ônibus com banco no caminho. As casas ficam entre 24 e 47 cm acima do terreno e as escadas das varandas passam. Decisão: corrigir os pontos que o teste achou (bancos dos quiosques e pontos de ônibus no caminho e as escadas grandes de pedra). Se o dono achar outra casa travando, basta dizer onde.",
+      "descricao": "Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação. 24/12, medido: o personagem entrou de fora até o meio em 45 de 66 construções. As casas ficam entre 24 e 47 cm acima do terreno e as escadas das varandas passam. Conferido de perto: os lugares onde ele parava eram jardineiras e canteiros de praça, rotatórias de pedra e a igreja, que são sólidos ou não têm entrada, e não casas com porta travada. Nenhum banco fecha passagem, então nada foi tirado. Falta: testar as escadas grandes de pedra do pé ao topo e entrar com o personagem em 6 casas mais afastadas. Se o dono achar uma casa travando, basta dizer onde.",
+      "item": "Casas sem nivelamento correto: Existem casas que estão sem nivelamento correto. Precisa corrigir essas casas para facilitar a movimentação. 24/12, medido: o personagem entrou de fora até o meio em 45 de 66 construções. As casas ficam entre 24 e 47 cm acima do terreno e as escadas das varandas passam. Conferido de perto: os lugares onde ele parava eram jardineiras e canteiros de praça, rotatórias de pedra e a igreja, que são sólidos ou não têm entrada, e não casas com porta travada. Nenhum banco fecha passagem, então nada foi tirado. Falta: testar as escadas grandes de pedra do pé ao topo e entrar com o personagem em 6 casas mais afastadas. Se o dono achar uma casa travando, basta dizer onde.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -194,9 +194,9 @@
     {
       "id": 22,
       "titulo": "Preencher mais as casas vazias de loot",
-      "descricao": "Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
-      "item": "Preencher mais as casas vazias de loot: Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem.",
-      "status": "em_andamento",
+      "descricao": "Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem. 24/12, feito: os dois salões grandes de madeira do norte, que estavam vazios, ganharam 44 móveis com saque: caixotes, barris, bancadas, ferramentas e mesa com cadeiras, junto das paredes, com bancadas no meio. O personagem atravessou cada salão por 5 caminhos sem travar (10 de 10) e pelo menos 80% do chão ficou livre. Nenhum móvel foi tirado do jogo. Provado na Unity. Ficaram para depois três lugares onde os móveis sairiam pela parede: a loja da Praça, um salão ao sul e um galpão girado.",
+      "item": "Preencher mais as casas vazias de loot: Tem muita casa vazia, sem nada para lootear dentro, principalmente as mais afastadas. Precisa preencher com móveis e saque, colocados de modo que não travem o personagem. 24/12, feito: os dois salões grandes de madeira do norte, que estavam vazios, ganharam 44 móveis com saque: caixotes, barris, bancadas, ferramentas e mesa com cadeiras, junto das paredes, com bancadas no meio. O personagem atravessou cada salão por 5 caminhos sem travar (10 de 10) e pelo menos 80% do chão ficou livre. Nenhum móvel foi tirado do jogo. Provado na Unity. Ficaram para depois três lugares onde os móveis sairiam pela parede: a loja da Praça, um salão ao sul e um galpão girado.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -302,8 +302,8 @@
     {
       "id": 34,
       "titulo": "Casarão Leste: inimigos infinitos",
-      "descricao": "No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. Continua difícil, mas com fim visível. Fácil de ajustar se o dono quiser outro número.",
-      "item": "Casarão Leste: inimigos infinitos: No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. Continua difícil, mas com fim visível. Fácil de ajustar se o dono quiser outro número.",
+      "descricao": "No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. 25/12, primeira medida: Casarão Norte caiu de 117 para 87 inimigos, com no máximo 45 ativos e a horda acabando; na casa de tijolos o teto de 45 ativos já vale, mas a horda caiu só de 111 para 103, porque ali é uma horda de missão. Corrigido para valer também nela; falta medir de novo. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número.",
+      "item": "Casarão Leste: inimigos infinitos: No Casarão Leste parece que ficam surgindo inimigos o tempo todo, de maneira infinita. 24/12, medido: nenhum inimigo renasce perto do jogador. O que parece infinito é a horda grande da casa de tijolos leste/Reduto (111) e do Casarão Norte (117) chegando em fila, até 90 de uma vez. Decisão: diminuir a pressão nesses dois lugares, com cerca de 30% a menos de inimigos na horda e no máximo 45 ativos de uma vez ali. 25/12, primeira medida: Casarão Norte caiu de 117 para 87 inimigos, com no máximo 45 ativos e a horda acabando; na casa de tijolos o teto de 45 ativos já vale, mas a horda caiu só de 111 para 103, porque ali é uma horda de missão. Corrigido para valer também nela; falta medir de novo. Continua difícil, com fim visível. Fácil de ajustar se o dono quiser outro número.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
