@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-26T13:45:47-03:00",
+  "atualizado_em": "2026-12-26T19:45:49-03:00",
   "itens": [
     {
       "id": 1,
@@ -995,8 +995,8 @@
     {
       "id": 111,
       "titulo": "Inimigos de outro andar aparecendo no hospital",
-      "descricao": "Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo.",
-      "item": "Inimigos de outro andar aparecendo no hospital: Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo.",
+      "descricao": "Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Inimigos de outro andar aparecendo no hospital: Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1004,8 +1004,8 @@
     {
       "id": 112,
       "titulo": "Escada do hospital não sobe e minimapa sem a planta",
-      "descricao": "As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar.",
-      "item": "Escada do hospital não sobe e minimapa sem a planta: As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar.",
+      "descricao": "As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Escada do hospital não sobe e minimapa sem a planta: As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1013,8 +1013,8 @@
     {
       "id": 113,
       "titulo": "Bancada do hospital diz que é cofre trancado",
-      "descricao": "Jogando online, a bancada de pesquisa e vários móveis de saque do hospital davam o aviso de cofre trancado. Causa: os 21 móveis do 5º andar usavam a lista de prêmios do cofre forte, e o servidor achava que eram cofres trancados. Consertado: os 146 móveis abrem, sozinho e em grupo. Vale no jogo online quando sair a próxima versão.",
-      "item": "Bancada do hospital diz que é cofre trancado: Jogando online, a bancada de pesquisa e vários móveis de saque do hospital davam o aviso de cofre trancado. Causa: os 21 móveis do 5º andar usavam a lista de prêmios do cofre forte, e o servidor achava que eram cofres trancados. Consertado: os 146 móveis abrem, sozinho e em grupo. Vale no jogo online quando sair a próxima versão.",
+      "descricao": "Jogando online, a bancada de pesquisa e vários móveis de saque do hospital davam o aviso de cofre trancado. Causa: os 21 móveis do 5º andar usavam a lista de prêmios do cofre forte, e o servidor achava que eram cofres trancados. Consertado: os 146 móveis abrem, sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Bancada do hospital diz que é cofre trancado: Jogando online, a bancada de pesquisa e vários móveis de saque do hospital davam o aviso de cofre trancado. Causa: os 21 móveis do 5º andar usavam a lista de prêmios do cofre forte, e o servidor achava que eram cofres trancados. Consertado: os 146 móveis abrem, sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1022,8 +1022,8 @@
     {
       "id": 114,
       "titulo": "Inimigos do hospital difíceis de acertar online",
-      "descricao": "Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou.",
-      "item": "Inimigos do hospital difíceis de acertar online: Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou.",
+      "descricao": "Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Inimigos do hospital difíceis de acertar online: Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1031,8 +1031,8 @@
     {
       "id": 115,
       "titulo": "Som ao pegar item raro",
-      "descricao": "Antes, só tocava som quando o item raro aparecia no saque; pegar nunca teve som. Agora pegar um item épico ou lendário toca um som curto, diferente para cada raridade: do chão, do saque (corpo, armário, baú, pegar tudo) e do prêmio de missão, sozinho e em grupo. Provado sozinho e online; falta o dono ouvir no jogo.",
-      "item": "Som ao pegar item raro: Antes, só tocava som quando o item raro aparecia no saque; pegar nunca teve som. Agora pegar um item épico ou lendário toca um som curto, diferente para cada raridade: do chão, do saque (corpo, armário, baú, pegar tudo) e do prêmio de missão, sozinho e em grupo. Provado sozinho e online; falta o dono ouvir no jogo.",
+      "descricao": "Antes, só tocava som quando o item raro aparecia no saque; pegar nunca teve som. Agora pegar um item épico ou lendário toca um som curto, diferente para cada raridade: do chão, do saque (corpo, armário, baú, pegar tudo) e do prêmio de missão, sozinho e em grupo. Provado sozinho e online; falta o dono ouvir no jogo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Som ao pegar item raro: Antes, só tocava som quando o item raro aparecia no saque; pegar nunca teve som. Agora pegar um item épico ou lendário toca um som curto, diferente para cada raridade: do chão, do saque (corpo, armário, baú, pegar tudo) e do prêmio de missão, sozinho e em grupo. Provado sozinho e online; falta o dono ouvir no jogo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1040,8 +1040,8 @@
     {
       "id": 116,
       "titulo": "Marquise do hospital tapa a visão",
-      "descricao": "A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo.",
-      "item": "Marquise do hospital tapa a visão: A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo.",
+      "descricao": "A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Marquise do hospital tapa a visão: A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1049,8 +1049,8 @@
     {
       "id": 117,
       "titulo": "Matar os pacientes ainda deitados nas camas",
-      "descricao": "Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo.",
-      "item": "Matar os pacientes ainda deitados nas camas: Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo.",
+      "descricao": "Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
+      "item": "Matar os pacientes ainda deitados nas camas: Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
