@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-26T07:45:35-03:00",
+  "atualizado_em": "2026-12-26T13:45:47-03:00",
   "itens": [
     {
       "id": 1,
@@ -995,18 +995,18 @@
     {
       "id": 111,
       "titulo": "Inimigos de outro andar aparecendo no hospital",
-      "descricao": "Dentro do hospital, os inimigos dos andares de cima aparecem na tela e parecem estar voando. Inimigo de outro andar, acima ou abaixo, não pode aparecer. Isso já tinha sido corrigido nas casas, mas o hospital ficou de fora. O conserto vale para todos os prédios de andares.",
-      "item": "Inimigos de outro andar aparecendo no hospital: Dentro do hospital, os inimigos dos andares de cima aparecem na tela e parecem estar voando. Inimigo de outro andar, acima ou abaixo, não pode aparecer. Isso já tinha sido corrigido nas casas, mas o hospital ficou de fora. O conserto vale para todos os prédios de andares.",
-      "status": "em_andamento",
+      "descricao": "Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo.",
+      "item": "Inimigos de outro andar aparecendo no hospital: Dentro do hospital, inimigos de outro andar apareciam voando. Agora o hospital usa a mesma regra das casas: inimigo, personagem e marca de alerta de outro andar, acima ou abaixo, não aparecem. Provado sozinho e em grupo.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
     {
       "id": 112,
       "titulo": "Escada do hospital não sobe e minimapa sem a planta",
-      "descricao": "No hospital, o personagem tenta subir a escada, trava e volta para o andar de baixo. E, dentro do hospital, o minimapa mostra o telhado em vez da planta do andar onde o jogador está, como já acontece nas casas.",
-      "item": "Escada do hospital não sobe e minimapa sem a planta: No hospital, o personagem tenta subir a escada, trava e volta para o andar de baixo. E, dentro do hospital, o minimapa mostra o telhado em vez da planta do andar onde o jogador está, como já acontece nas casas.",
-      "status": "em_andamento",
+      "descricao": "As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar.",
+      "item": "Escada do hospital não sobe e minimapa sem a planta: As escadas do hospital travavam e devolviam o jogador ao andar de baixo. Agora as três escadas sobem e descem normalmente, provadas com o personagem andando. O minimapa e o mapa grande mostram a planta do andar onde o jogador está, com seletor de andar.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -1022,8 +1022,8 @@
     {
       "id": 114,
       "titulo": "Inimigos do hospital difíceis de acertar online",
-      "descricao": "Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido: em grupo, no 1º, 4º e 6º andar, a mira pega o paciente de 94% a 100% das vezes, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. Falta a prova completa de dois jogadores.",
-      "item": "Inimigos do hospital difíceis de acertar online: Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido: em grupo, no 1º, 4º e 6º andar, a mira pega o paciente de 94% a 100% das vezes, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. Falta a prova completa de dois jogadores.",
+      "descricao": "Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou.",
+      "item": "Inimigos do hospital difíceis de acertar online: Causa: a mira batia no teto e na parede de fora dos andares escondidos do hospital, e a parte do paciente que recebe o tiro ficava em pé mesmo com ele deitado. Corrigido e provado sozinho e em grupo, no 1º, 4º e 6º andar: a mira pega o paciente, os tiros chegam e o servidor confirma a morte. Marcas de alerta de outros andares não aparecem mais. O teste completo de dois jogadores passou.",
       "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1040,18 +1040,18 @@
     {
       "id": 116,
       "titulo": "Marquise do hospital tapa a visão",
-      "descricao": "Na frente do hospital, a marquise do Pronto Socorro cobre o personagem, e não dá para ver o chão nem para onde ir. Ela tem que sumir ou ficar transparente quando o jogador estiver embaixo, como os telhados das casas.",
-      "item": "Marquise do hospital tapa a visão: Na frente do hospital, a marquise do Pronto Socorro cobre o personagem, e não dá para ver o chão nem para onde ir. Ela tem que sumir ou ficar transparente quando o jogador estiver embaixo, como os telhados das casas.",
-      "status": "em_andamento",
+      "descricao": "A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo.",
+      "item": "Marquise do hospital tapa a visão: A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
     {
       "id": 117,
       "titulo": "Matar os pacientes ainda deitados nas camas",
-      "descricao": "No hospital, o jogador tem que poder atirar e matar os pacientes deitados nas camas antes que eles acordem. Com animação própria de levar tiro e morrer ali na maca, sem levantar. Morto na cama, fica como corpo normal, que dá para revistar e não levanta mais. Vale sozinho e em grupo.",
-      "item": "Matar os pacientes ainda deitados nas camas: No hospital, o jogador tem que poder atirar e matar os pacientes deitados nas camas antes que eles acordem. Com animação própria de levar tiro e morrer ali na maca, sem levantar. Morto na cama, fica como corpo normal, que dá para revistar e não levanta mais. Vale sozinho e em grupo.",
-      "status": "em_andamento",
+      "descricao": "Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo.",
+      "item": "Matar os pacientes ainda deitados nas camas: Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     }
