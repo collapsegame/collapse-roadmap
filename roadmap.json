@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-25T19:45:44-03:00",
+  "atualizado_em": "2026-12-26T01:45:32-03:00",
   "itens": [
     {
       "id": 1,
@@ -824,10 +824,10 @@
     {
       "id": 92,
       "titulo": "Muretas em que o personagem não consegue subir",
-      "descricao": "Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima.",
-      "item": "Muretas em que o personagem não consegue subir: Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima. 25/12: no casarão sul, o pulo não enxergava o corrimão da varanda. Agora enxerga, e o personagem passa por cima nos 4 pontos testados. Na casa do centro, o que trava é o peitoril de uma janela, e esse continua sem passagem de propósito. As outras muretas do mapa continuam iguais.",
+      "item": "Muretas em que o personagem não consegue subir: Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima. 25/12: no casarão sul, o pulo não enxergava o corrimão da varanda. Agora enxerga, e o personagem passa por cima nos 4 pontos testados. Na casa do centro, o que trava é o peitoril de uma janela, e esse continua sem passagem de propósito. As outras muretas do mapa continuam iguais.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
@@ -842,10 +842,10 @@
     {
       "id": 94,
       "titulo": "Tiro passa pelo vão da porta do casarão",
-      "descricao": "Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.",
-      "item": "Tiro passa pelo vão da porta do casarão: Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada. 25/12: todas as portas fechadas do jogo foram medidas. Em 13 das 32 sobrava uma fresta de 5 a 10 cm entre a porta e o batente, e o tiro passava. Agora a porta encosta no batente, e a que fica quase fechada termina de fechar. Depois do conserto: 32 portas fechadas, nenhuma fresta, nenhum tiro passa.",
+      "item": "Tiro passa pelo vão da porta do casarão: Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada. 25/12: todas as portas fechadas do jogo foram medidas. Em 13 das 32 sobrava uma fresta de 5 a 10 cm entre a porta e o batente, e o tiro passava. Agora a porta encosta no batente, e a que fica quase fechada termina de fechar. Depois do conserto: 32 portas fechadas, nenhuma fresta, nenhum tiro passa.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
@@ -860,10 +860,10 @@
     {
       "id": 96,
       "titulo": "Lampião solto no ar perto do galpão",
-      "descricao": "Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.",
-      "item": "Lampião solto no ar perto do galpão: Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.",
-      "status": "a_fazer",
-      "nivel": "depois",
+      "descricao": "Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar. 25/12: a causa eram as luzes do galpão, que caíam no lugar das janelas e ficavam penduradas no vidro. As lanternas, arandelas e estandartes que caíam em janela (22 pontos) foram para os cantos de parede sólida, sem tirar nenhum, e a luz e a sombra ficam. Sobram 2 placas pequenas de arandela na borda de uma janela, só visíveis de dentro.",
+      "item": "Lampião solto no ar perto do galpão: Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar. 25/12: a causa eram as luzes do galpão, que caíam no lugar das janelas e ficavam penduradas no vidro. As lanternas, arandelas e estandartes que caíam em janela (22 pontos) foram para os cantos de parede sólida, sem tirar nenhum, e a luz e a sombra ficam. Sobram 2 placas pequenas de arandela na borda de uma janela, só visíveis de dentro.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {
@@ -896,10 +896,10 @@
     {
       "id": 100,
       "titulo": "Grade do barco nem sempre segura o personagem",
-      "descricao": "Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.",
-      "item": "Grade do barco nem sempre segura o personagem: Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.",
-      "status": "a_fazer",
-      "nivel": "menos_urgente",
+      "descricao": "Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre. 25/12: a causa era o balanço do barco, que empurrava o personagem para cima quando ele encostava na grade, e ele passava por cima. Agora uma trava presa ao barco segura o personagem do lado certo da grade, e quem pula de propósito continua pulando. Testado com o personagem 152 vezes, andando, correndo e dando dash: antes passavam de 70 a 90, agora nenhuma atravessa a grade. Os poucos casos que sobraram são dash na ponta da grade, onde o personagem dá a volta pelo vão ao lado da cabine.",
+      "item": "Grade do barco nem sempre segura o personagem: Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre. 25/12: a causa era o balanço do barco, que empurrava o personagem para cima quando ele encostava na grade, e ele passava por cima. Agora uma trava presa ao barco segura o personagem do lado certo da grade, e quem pula de propósito continua pulando. Testado com o personagem 152 vezes, andando, correndo e dando dash: antes passavam de 70 a 90, agora nenhuma atravessa a grade. Os poucos casos que sobraram são dash na ponta da grade, onde o personagem dá a volta pelo vão ao lado da cabine.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
       "pedido_por": "Claude"
     },
     {

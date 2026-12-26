@@ -1,19 +1,16 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-25T19:45:44-03:00. Total de itens: 110.
+Atualizado em 2026-12-26T01:45:32-03:00. Total de itens: 110.
 
 ## A fazer: mais urgente (0)
 
 
-## A fazer: menos urgente (5)
+## A fazer: menos urgente (2)
 
-- **#92 Muretas em que o personagem não consegue subir.** Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima.
-- **#94 Tiro passa pelo vão da porta do casarão.** Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada.
-- **#100 Grade do barco nem sempre segura o personagem.** Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre.
 - **#108 Bots de teste que entram no servidor como jogadores.** Ideia do dono (23/12): bots que simulam jogadores só para teste, entrando no servidor para provar o que hoje só dá para testar com um amigo: ônibus em dupla, desmarcar em dupla, queda de conexão e partida cheia. Ninguém de fora vê. Recomendado começar por este.
 - **#109 Grupos rivais saqueando a cidade (inimigos humanos assumidos).** Ideia do dono (23/12): bots que simulam jogadores. Em vez de fingir que são pessoas, viram inimigos humanos assumidos, como grupos rivais com nome de facção que saqueiam, lutam e fogem de barco. Trabalho pesado e gasta servidor: melhor depois do servidor no VPS e com poucos por partida.
 
-## A fazer: pode ficar para depois (depende de outras coisas) (9)
+## A fazer: pode ficar para depois (depende de outras coisas) (8)
 
 - **#7 Posicionamento de itens nas casas.** Ajustar o posicionamento dos itens dentro das casas que estão atrapalhando a movimentação.
 - **#25 Atualização semanal no Discord.** Criar um sistema que atualize o Discord semanalmente com todas as novidades: tudo o que é corrigido e também onde foram identificadas melhorias.
@@ -23,12 +20,11 @@ Atualizado em 2026-12-25T19:45:44-03:00. Total de itens: 110.
 - **#53 Mais habilidades, incluindo de longa distância.** Criar mais habilidades, incluindo habilidades de longa distância para atingir o inimigo.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
-- **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar.
 
 ## Em andamento (0)
 
 
-## Corrigido, falta testar mais a fundo (82)
+## Corrigido, falta testar mais a fundo (86)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Regra do dono (24/12): na base do refúgio, o líder da party escolhe o destino. Aparece um aviso na tela dos outros jogadores para aceitarem, dizendo que estão prontos. Quem aceita vai para o destino que o líder escolheu; quem está longe do barco é teletransportado direto para lá. Quem não aceita fica para trás. Dentro da expedição, tudo continua igual a hoje. Feito em 24/12: só o líder zarpa; os outros recebem a placa "<líder> chamou a party" com MEU EQUIPAMENTO, KIT GRATUITO ou FICAR NA BASE. Provado com dois jogos e servidor de teste: aceitar, recusar e longe do barco (32 m, chegou no mesmo ponto). Falta testar com 3 ou 4 jogadores.
@@ -99,11 +95,15 @@ Atualizado em 2026-12-25T19:45:44-03:00. Total de itens: 110.
 - **#89 Texto em inglês no rodapé da tela.** Texto em inglês no rodapé da tela. 24/12, feito: o texto antigo fica escondido ao abrir a base e a cidade. Provado na Unity.
 - **#90 Título da tela de escolha do personagem.** Título da tela de escolha do personagem. 24/12, feito: agora é "ESCOLHA A ROUPA DO DRONGO", inteiro em telas 16:9, 21:9 e 32:9. Provado na Unity.
 - **#91 Casarão no meio da rua, na entrada do reduto.** Um casarão antigo da Praça ficou em cima da rua, na entrada do reduto, e um carro destruído ocupa meia pista ali perto. Liberar a passagem. 25/12: o casarão mudou para o terreno livre ao lado, de frente para a rua e de costas para a água, e os dois carros destruídos saíram da faixa, junto com a sucata. Nada foi apagado, só mudado de lugar. Provado: a rua ficou livre de ponta a ponta, o personagem andou por ela inteira sem travar e os inimigos passam.
+- **#92 Muretas em que o personagem não consegue subir.** Em dois lugares cobertos, um na casa do centro e outro no casarão sul, o personagem trava na mureta em vez de passar por cima. 25/12: no casarão sul, o pulo não enxergava o corrimão da varanda. Agora enxerga, e o personagem passa por cima nos 4 pontos testados. Na casa do centro, o que trava é o peitoril de uma janela, e esse continua sem passagem de propósito. As outras muretas do mapa continuam iguais.
 - **#93 Muro alto que dá para atravessar pulando.** Em um ponto do muro alto contra enchente, o personagem atravessa o muro ao pular. O muro tem que segurar. 25/12: testado de novo com o personagem, andando e pulando em 28 pontos do muro, de frente e na diagonal (84 tentativas). O muro segurou em todas. O teste antigo dava alarme falso nas pontas do muro, onde o personagem só dá a volta por fora. Não era defeito, e nada foi mudado.
+- **#94 Tiro passa pelo vão da porta do casarão.** Uma das portas de casarão tem um vão entre as folhas, e parte dos tiros passa por ele com a porta fechada. 25/12: todas as portas fechadas do jogo foram medidas. Em 13 das 32 sobrava uma fresta de 5 a 10 cm entre a porta e o batente, e o tiro passava. Agora a porta encosta no batente, e a que fica quase fechada termina de fechar. Depois do conserto: 32 portas fechadas, nenhuma fresta, nenhum tiro passa.
 - **#95 Letras maiores que o espaço no inventário.** Letras maiores que o espaço no inventário. 24/12, feito: números e nomes se ajustam ao tamanho da casa e a ficha do item ficou mais alta. Provado na Unity (23 textos, nenhum estourado).
+- **#96 Lampião solto no ar perto do galpão.** Do lado de fora do galpão, sobre a calçada, um lampião aparece solto no ar. 25/12: a causa eram as luzes do galpão, que caíam no lugar das janelas e ficavam penduradas no vidro. As lanternas, arandelas e estandartes que caíam em janela (22 pontos) foram para os cantos de parede sólida, sem tirar nenhum, e a luz e a sombra ficam. Sobram 2 placas pequenas de arandela na borda de uma janela, só visíveis de dentro.
 - **#97 Bolsa cheia do parceiro: item fica voltando para o chão.** Bolsa cheia do parceiro: o item ficava voltando para o chão. 24/12, feito: com a mochila cheia, o item fica parado no chão, não some e volta, e o jogo avisa que a mochila está cheia. Provado com dois jogos.
 - **#98 Braço dentro do muro na cobertura e arma atrasada ao levantar.** Na cobertura, o braço direito do personagem entrava no muro. Ao levantar, a arma voltava para a mão cerca de 1 segundo atrasada. Os dois foram corrigidos.
 - **#99 Fornalha do ônibus: corpo saía do lugar ao jogar o saco.** Na missão do ônibus, ao jogar o saco na fornalha, o corpo do personagem saía do lugar e voltava de repente. Agora ele fica parado no lugar certo.
+- **#100 Grade do barco nem sempre segura o personagem.** Em alguns momentos o personagem passa pela grade do barco. A grade tem que segurar sempre. 25/12: a causa era o balanço do barco, que empurrava o personagem para cima quando ele encostava na grade, e ele passava por cima. Agora uma trava presa ao barco segura o personagem do lado certo da grade, e quem pula de propósito continua pulando. Testado com o personagem 152 vezes, andando, correndo e dando dash: antes passavam de 70 a 90, agora nenhuma atravessa a grade. Os poucos casos que sobraram são dash na ponta da grade, onde o personagem dá a volta pelo vão ao lado da cabine.
 - **#101 Gesto errado ao arrombar o cofre.** Ao arrombar o cofre forte, o Drongo faz um gesto errado, meio ajoelhado de lado e com a mão no ar. Antes havia um gesto certo, ajoelhado de frente para o cofre, mexendo na porta. É preciso voltar a esse gesto, para o jogador e para quem estiver vendo. 22/12: o gesto voltou a ser ajoelhado de frente para a porta, com a mão na roda, tanto para quem abre quanto na tela do parceiro. 23/12, dono: o gesto parecia de reanimar, pressionando; precisava ser de tentar abrir o cofre. Gesto novo: ajoelhado de frente, o punho gira a roda 3 vezes com a outra mão espalmada na porta e no fim ele puxa; o parceiro vê igual. Também: o personagem desarmado parado olha em volta com os braços soltos, e andando os braços balançam com o passo (antes o braço ficava dobrado segurando uma arma que não existia). Instalado e provado (cofre 12/12, dois jogos sem falhas, desarmado 6/6); falta o Play do dono.
 - **#102 Desmarcar item marcado para a party.** Depois de marcar um item, não dá para tirar a marca. Ao abrir o móvel, o item nem aparece como marcado, mas a marca continua no cenário. Tem que dar para desmarcar de dois jeitos: no próprio lugar, ao abrir o móvel, e de longe, clicando na marca no cenário e escolhendo Desmarcar. 22/12: as duas formas funcionam; o menu abre colado na marca, inteiro na tela, fora do minimapa e da barra, e fecha ao desmarcar. Instalado e provado (107 certos e 0 falhas, mais 89/0 de regressão, 16 fotos); falta o Play do dono.
 - **#103 Camas e móveis travando os corredores do Casarão Norte.** No Casarão Norte há camas e outros móveis no meio dos corredores, no primeiro e no segundo andar, travando a passagem. Os corredores de todos os andares têm que ficar livres. 22/12: corredores do Casarão Norte livres e mais 6 casas arrumadas (passagens travadas 11 → 1), sem tirar nenhum móvel; sobrou só uma cama do Casarão Sul que não coube. Instalado e provado; falta o Play do dono. 22/12 noite: o jogo não apaga mais nenhum móvel ao abrir a partida (antes tirava 8: 1 criado-mudo e 7 peças do galpão); os 8 foram para um lugar livre no mesmo prédio. Instalado e provado (12 certos, 0 falhas); falta o Play do dono.
