@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-27T07:45:50-03:00. Total de itens: 144.
+Atualizado em 2026-12-27T13:45:53-03:00. Total de itens: 144.
 
 ## A fazer: mais urgente (0)
 
@@ -21,7 +21,7 @@ Atualizado em 2026-12-27T07:45:50-03:00. Total de itens: 144.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (25)
+## Em andamento (24)
 
 - **#119 Hospital cheio de inimigos e fuga mais difícil.** O hospital está praticamente vazio; deveria ter muitos inimigos acordados lá dentro, além dos que dormem nas camas. A fuga também está fácil: poucas ondas e muito espaçadas. Fazer: mais inimigos andando pelos andares, ondas maiores e mais seguidas na fuga, e o Operador com drone de energia dentro do hospital (item 125). O hospital tem que ser zona vermelha (PERIGOSO), com muitos inimigos e saque melhor. Hoje ele não está em nenhuma zona, então vira zona perigosa no mapa e os móveis rendem mais.
 - **#120 Ponte de madeira do hospital: trancada e jogando o personagem na água.** Na ponte norte perto do hospital o jogador consegue cair na água. Fechar as beiradas com colisão justa, sem travar o personagem. A ponte de madeira que liga a ilha do hospital ao lado do Muro de contenção Leste não chega a lugar nenhum, porque a ponta norte fica fechada. Precisa de duas aberturas perto das casinhas ao norte da ponte. Além disso, a ponte joga os personagens na água o tempo todo.
@@ -40,7 +40,6 @@ Atualizado em 2026-12-27T07:45:50-03:00. Total de itens: 144.
 - **#134 Barracões do Oeste com saque médio.** A área dos Barracões do Oeste, perto do Muro de contenção Oeste, hoje é vazia. Transformar em zona de saque MÉDIO (amarela no mapa), com coisas para revistar nos três barracões e em volta.
 - **#135 Marcar o nível de saque nas áreas sem zona.** Casa de tijolos Sul, Ilha do Meio, Repetidora e Praça Tiradentes estão sem marcação de nível de saque. Marcar cada uma com o seu nível e a mancha no mapa. Proposta: Praça Tiradentes RARO (área grande, com muitas casas e a catedral) e as outras MÉDIO. Conferir também os outros lugares com nome no mapa que ainda estão sem zona.
 - **#136 Sniper Jupiter: tempo entre tiros bem menor.** O reforço da sniper Jupiter não foi suficiente. Ela precisa de um tempo bem menor entre um tiro e outro, porque hoje tem que esperar muito: são 11 tiros por minuto, cerca de 5,5 s entre tiros. Proposta: cerca de 1,5 s entre tiros (40 por minuto), mantendo o dano de 200 e o pente de 6.
-- **#137 Raridade das armas especiais e nome da raridade no cartão do item.** As armas com efeito próprio estão como Rara, mas deveriam ser pelo menos Épicas. Rara fica só para a Carniceiro Uivo e a Agressor Matilha. Sobem para Épica: Ferrolho Gêmeo, Vespeiro e Corisco, com os esquemas delas. O cartão do item (painel do lado direito do inventário e do baú) tem que escrever a raridade de todo item, na cor dela. O espaço do escudo vestido também mostra a moldura da cor da raridade (o Orbe de Faraday é Lendário, dourado). As chances de saque não mudam.
 - **#138 Desistir da missão do hospital tira o mapa da Lena.** Ao desistir da missão do hospital (Ala 42), o item do mapa dela tem que sumir na hora em que o jogador desiste, de onde ele estiver (mochila, bolso seguro, baú), sem deixar o mapa sobrando.
 - **#139 Esquemas de cura e escudo mais raros (mais perto do hospital).** Os esquemas de cura e de escudo, e os itens raros que pedem esquema, estão caindo fácil pelo mapa. Regra: só de inimigos fortes (Abominação e chefes) em zona especial, ou em missões e contratos; no máximo 1 por corpo; móvel comum não dá. Chance maior perto do hospital (Ala 42, zona vermelha). Precisa de servidor novo. Entra nesta versão.
 - **#140 Tiro no drone: som de metal, sem assovio.** Ao acertar tiros no drone toca um assovio feio. O certo é um impacto de bala em metal, bonito, com variações. Vale no online também. Entra nesta versão.
@@ -49,7 +48,7 @@ Atualizado em 2026-12-27T07:45:50-03:00. Total de itens: 144.
 - **#143 Hospital: cômodos bem escuros à noite.** Alguns cômodos do hospital sem nenhuma luz, para ficar bem escuro à noite. Com o efeito de abrir a estrutura, a luz de fora não entra à noite; só a lanterna ilumina. Sombras ficam. Entra nesta versão.
 - **#144 Bots de PvP no modo dev.** No modo de desenvolvimento, colocar bots na partida para testar o PvP. O bot entra como jogador com kit sorteado, saqueia, luta contra infectados, atira, se cobre, cura, foge, reanima a dupla, extrai de barco e deixa o corpo para revistar. Fora do placar e sem perfil. Etapa 1 (lutar e morrer) primeiro; entra nesta versão se ficar pronta a tempo. Ligado ao #108.
 
-## Corrigido, falta testar mais a fundo (95)
+## Corrigido, falta testar mais a fundo (96)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Regra do dono (24/12): na base do refúgio, o líder da party escolhe o destino. Aparece um aviso na tela dos outros jogadores para aceitarem, dizendo que estão prontos. Quem aceita vai para o destino que o líder escolheu; quem está longe do barco é teletransportado direto para lá. Quem não aceita fica para trás. Dentro da expedição, tudo continua igual a hoje. Feito em 24/12: só o líder zarpa; os outros recebem a placa "<líder> chamou a party" com MEU EQUIPAMENTO, KIT GRATUITO ou FICAR NA BASE. Provado com dois jogos e servidor de teste: aceitar, recusar e longe do barco (32 m, chegou no mesmo ponto). Falta testar com 3 ou 4 jogadores.
@@ -146,6 +145,7 @@ Atualizado em 2026-12-27T07:45:50-03:00. Total de itens: 144.
 - **#117 Matar os pacientes ainda deitados nas camas.** Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.
 - **#118 Móveis do hospital com saque (gavetas e portas abrem).** O hospital tinha muitos móveis que não davam para revistar. Agora 1.105 móveis de guardar (armários, gavetas, arquivos, criados-mudos, carrinhos e outros, 15 tipos) têm saque, e em 13 tipos a gaveta, porta ou tampa abre na hora de revistar. O total de itens do hospital ficou igual, só espalhado em mais lugares. Provado sozinho e online. 26/12: já está na versão 2026.12.26-1846, no itch e no servidor.
 - **#129 Tirar e colocar o escudo a hora que quiser.** Tem que dar para tirar e colocar o escudo a qualquer hora. Causa: uma trava antiga deixava o escudo vestido só trocar por outro na partida. Corrigido em 27/12: tirar arrastando para a mochila, com dois cliques ou pelo botão "Tirar escudo" na ficha; vestir de novo quando quiser; a carga volta como estava, não cheia; mochila lotada recusa e avisa. A regra da bolsa vestida não muda. Provado sozinho e online, com e sem queda. Não precisa de servidor novo. Chega aos jogadores na próxima versão.
+- **#137 Raridade das armas especiais e nome da raridade no cartão do item.** Armas com efeito próprio são pelo menos Épicas, o cartão mostra a raridade de todo item e há um fundo bonito atrás da arma equipada. Corrigido em 27/12: Ferrolho Gêmeo, Vespeiro e Corisco (e os esquemas) viraram Épica; Rara fica só para a Carniceiro Uivo e a Agressor Matilha; as chances de saque não mudaram. Todo cartão escreve a raridade na cor dela, e o escudo e a bolsa vestidos têm moldura na cor. Nos espaços das armas há um fundo de losangos escuros com luzes que acendem devagar: verde na Rara, roxo na Épica, dourado com um reflexo na Lendária; a Comum fica sem fundo. Provado sozinho e online sem queda; não pesa no inventário. Na prova com queda, a reanimação com a seringa falhou por distância, sem relação com este item. Não precisa de servidor novo. Chega aos jogadores na próxima versão.
 
 ## Concluído (14)
 

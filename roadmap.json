@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-27T07:45:50-03:00",
+  "atualizado_em": "2026-12-27T13:45:53-03:00",
   "itens": [
     {
       "id": 1,
@@ -1229,9 +1229,9 @@
     {
       "id": 137,
       "titulo": "Raridade das armas especiais e nome da raridade no cartão do item",
-      "descricao": "As armas com efeito próprio estão como Rara, mas deveriam ser pelo menos Épicas. Rara fica só para a Carniceiro Uivo e a Agressor Matilha. Sobem para Épica: Ferrolho Gêmeo, Vespeiro e Corisco, com os esquemas delas. O cartão do item (painel do lado direito do inventário e do baú) tem que escrever a raridade de todo item, na cor dela. O espaço do escudo vestido também mostra a moldura da cor da raridade (o Orbe de Faraday é Lendário, dourado). As chances de saque não mudam.",
-      "item": "Raridade das armas especiais e nome da raridade no cartão do item: As armas com efeito próprio estão como Rara, mas deveriam ser pelo menos Épicas. Rara fica só para a Carniceiro Uivo e a Agressor Matilha. Sobem para Épica: Ferrolho Gêmeo, Vespeiro e Corisco, com os esquemas delas. O cartão do item (painel do lado direito do inventário e do baú) tem que escrever a raridade de todo item, na cor dela. O espaço do escudo vestido também mostra a moldura da cor da raridade (o Orbe de Faraday é Lendário, dourado). As chances de saque não mudam.",
-      "status": "em_andamento",
+      "descricao": "Armas com efeito próprio são pelo menos Épicas, o cartão mostra a raridade de todo item e há um fundo bonito atrás da arma equipada. Corrigido em 27/12: Ferrolho Gêmeo, Vespeiro e Corisco (e os esquemas) viraram Épica; Rara fica só para a Carniceiro Uivo e a Agressor Matilha; as chances de saque não mudaram. Todo cartão escreve a raridade na cor dela, e o escudo e a bolsa vestidos têm moldura na cor. Nos espaços das armas há um fundo de losangos escuros com luzes que acendem devagar: verde na Rara, roxo na Épica, dourado com um reflexo na Lendária; a Comum fica sem fundo. Provado sozinho e online sem queda; não pesa no inventário. Na prova com queda, a reanimação com a seringa falhou por distância, sem relação com este item. Não precisa de servidor novo. Chega aos jogadores na próxima versão.",
+      "item": "Raridade das armas especiais e nome da raridade no cartão do item: Armas com efeito próprio são pelo menos Épicas, o cartão mostra a raridade de todo item e há um fundo bonito atrás da arma equipada. Corrigido em 27/12: Ferrolho Gêmeo, Vespeiro e Corisco (e os esquemas) viraram Épica; Rara fica só para a Carniceiro Uivo e a Agressor Matilha; as chances de saque não mudaram. Todo cartão escreve a raridade na cor dela, e o escudo e a bolsa vestidos têm moldura na cor. Nos espaços das armas há um fundo de losangos escuros com luzes que acendem devagar: verde na Rara, roxo na Épica, dourado com um reflexo na Lendária; a Comum fica sem fundo. Provado sozinho e online sem queda; não pesa no inventário. Na prova com queda, a reanimação com a seringa falhou por distância, sem relação com este item. Não precisa de servidor novo. Chega aos jogadores na próxima versão.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
