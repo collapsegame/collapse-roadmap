@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-27T01:45:37-03:00",
+  "atualizado_em": "2026-12-27T07:45:50-03:00",
   "itens": [
     {
       "id": 1,
@@ -1121,8 +1121,8 @@
     {
       "id": 125,
       "titulo": "Operador com drone de energia (variante para a Ala 42)",
-      "descricao": "Trazer o inimigo do drone para o hospital, mas com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua com o drone de míssil. Já feito: o drone carrega 0,7 s antes de cada rajada de 3 raios (dá para desviar andando de lado), cada raio tira 8 de vida, e abatido o drone cai e o Operador saca a pistola. Provado sozinho no essencial. Falta: prova dentro do hospital, prova online e vídeo.",
-      "item": "Operador com drone de energia (variante para a Ala 42): Trazer o inimigo do drone para o hospital, mas com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua com o drone de míssil. Já feito: o drone carrega 0,7 s antes de cada rajada de 3 raios (dá para desviar andando de lado), cada raio tira 8 de vida, e abatido o drone cai e o Operador saca a pistola. Provado sozinho no essencial. Falta: prova dentro do hospital, prova online e vídeo.",
+      "descricao": "Trazer o inimigo do drone para o hospital, com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua igual: vermelho, com drone de míssil e Vesper vermelha. Ajustes (27/12): o Operador do hospital fica azul fraco e branco; o drone fica branco com luzes azuis e atira como metralhadora de energia; quando o drone cai, ele saca uma CORISCO pintada de amarelo, azul e branco, que atira em rajadas e tem som próprio. Falta: fazer, provar no hospital, online e vídeo. Entra nesta versão.",
+      "item": "Operador com drone de energia (variante para a Ala 42): Trazer o inimigo do drone para o hospital, com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua igual: vermelho, com drone de míssil e Vesper vermelha. Ajustes (27/12): o Operador do hospital fica azul fraco e branco; o drone fica branco com luzes azuis e atira como metralhadora de energia; quando o drone cai, ele saca uma CORISCO pintada de amarelo, azul e branco, que atira em rajadas e tem som próprio. Falta: fazer, provar no hospital, online e vídeo. Entra nesta versão.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
@@ -1157,9 +1157,9 @@
     {
       "id": 129,
       "titulo": "Tirar e colocar o escudo a hora que quiser",
-      "descricao": "Tem que dar para tirar e colocar o escudo a qualquer hora. Causa: uma trava antiga deixava o escudo vestido só trocar por outro na partida. Conserto pronto (27/12): tirar arrastando para a mochila, com dois cliques ou pelo botão \"Tirar escudo\" na ficha; vestir de novo quando quiser; a carga volta como estava, não cheia; mochila lotada recusa e avisa. A regra da bolsa vestida não muda. Não precisa de servidor novo. Falta a prova no jogo e instalar.",
-      "item": "Tirar e colocar o escudo a hora que quiser: Tem que dar para tirar e colocar o escudo a qualquer hora. Causa: uma trava antiga deixava o escudo vestido só trocar por outro na partida. Conserto pronto (27/12): tirar arrastando para a mochila, com dois cliques ou pelo botão \"Tirar escudo\" na ficha; vestir de novo quando quiser; a carga volta como estava, não cheia; mochila lotada recusa e avisa. A regra da bolsa vestida não muda. Não precisa de servidor novo. Falta a prova no jogo e instalar.",
-      "status": "em_andamento",
+      "descricao": "Tem que dar para tirar e colocar o escudo a qualquer hora. Causa: uma trava antiga deixava o escudo vestido só trocar por outro na partida. Corrigido em 27/12: tirar arrastando para a mochila, com dois cliques ou pelo botão \"Tirar escudo\" na ficha; vestir de novo quando quiser; a carga volta como estava, não cheia; mochila lotada recusa e avisa. A regra da bolsa vestida não muda. Provado sozinho e online, com e sem queda. Não precisa de servidor novo. Chega aos jogadores na próxima versão.",
+      "item": "Tirar e colocar o escudo a hora que quiser: Tem que dar para tirar e colocar o escudo a qualquer hora. Causa: uma trava antiga deixava o escudo vestido só trocar por outro na partida. Corrigido em 27/12: tirar arrastando para a mochila, com dois cliques ou pelo botão \"Tirar escudo\" na ficha; vestir de novo quando quiser; a carga volta como estava, não cheia; mochila lotada recusa e avisa. A regra da bolsa vestida não muda. Provado sozinho e online, com e sem queda. Não precisa de servidor novo. Chega aos jogadores na próxima versão.",
+      "status": "corrigido_falta_testar",
       "nivel": "",
       "pedido_por": "Henrique"
     },
@@ -1240,6 +1240,60 @@
       "titulo": "Desistir da missão do hospital tira o mapa da Lena",
       "descricao": "Ao desistir da missão do hospital (Ala 42), o item do mapa dela tem que sumir na hora em que o jogador desiste, de onde ele estiver (mochila, bolso seguro, baú), sem deixar o mapa sobrando.",
       "item": "Desistir da missão do hospital tira o mapa da Lena: Ao desistir da missão do hospital (Ala 42), o item do mapa dela tem que sumir na hora em que o jogador desiste, de onde ele estiver (mochila, bolso seguro, baú), sem deixar o mapa sobrando.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 139,
+      "titulo": "Esquemas de cura e escudo mais raros (mais perto do hospital)",
+      "descricao": "Os esquemas de cura e de escudo, e os itens raros que pedem esquema, estão caindo fácil pelo mapa. Regra: só de inimigos fortes (Abominação e chefes) em zona especial, ou em missões e contratos; no máximo 1 por corpo; móvel comum não dá. Chance maior perto do hospital (Ala 42, zona vermelha). Precisa de servidor novo. Entra nesta versão.",
+      "item": "Esquemas de cura e escudo mais raros (mais perto do hospital): Os esquemas de cura e de escudo, e os itens raros que pedem esquema, estão caindo fácil pelo mapa. Regra: só de inimigos fortes (Abominação e chefes) em zona especial, ou em missões e contratos; no máximo 1 por corpo; móvel comum não dá. Chance maior perto do hospital (Ala 42, zona vermelha). Precisa de servidor novo. Entra nesta versão.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 140,
+      "titulo": "Tiro no drone: som de metal, sem assovio",
+      "descricao": "Ao acertar tiros no drone toca um assovio feio. O certo é um impacto de bala em metal, bonito, com variações. Vale no online também. Entra nesta versão.",
+      "item": "Tiro no drone: som de metal, sem assovio: Ao acertar tiros no drone toca um assovio feio. O certo é um impacto de bala em metal, bonito, com variações. Vale no online também. Entra nesta versão.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 141,
+      "titulo": "Tiro do inimigo com som próprio (não igual à Vesper)",
+      "descricao": "O inimigo atirando usa o mesmo som da Vesper do jogador. O tiro do inimigo ganha som próprio, mais seco e ameaçador, para reconhecer pelo ouvido; a Vesper do jogador não muda. Vale no online. Entra nesta versão.",
+      "item": "Tiro do inimigo com som próprio (não igual à Vesper): O inimigo atirando usa o mesmo som da Vesper do jogador. O tiro do inimigo ganha som próprio, mais seco e ameaçador, para reconhecer pelo ouvido; a Vesper do jogador não muda. Vale no online. Entra nesta versão.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 142,
+      "titulo": "Hospital: escada com o efeito das casas de 2 andares",
+      "descricao": "No hospital não dá para perceber a troca de andar pela escada. Usar o mesmo efeito das casas de dois andares (as paredes se erguem ao subir) nos 6 andares, ao subir e ao descer. Entra nesta versão.",
+      "item": "Hospital: escada com o efeito das casas de 2 andares: No hospital não dá para perceber a troca de andar pela escada. Usar o mesmo efeito das casas de dois andares (as paredes se erguem ao subir) nos 6 andares, ao subir e ao descer. Entra nesta versão.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 143,
+      "titulo": "Hospital: cômodos bem escuros à noite",
+      "descricao": "Alguns cômodos do hospital sem nenhuma luz, para ficar bem escuro à noite. Com o efeito de abrir a estrutura, a luz de fora não entra à noite; só a lanterna ilumina. Sombras ficam. Entra nesta versão.",
+      "item": "Hospital: cômodos bem escuros à noite: Alguns cômodos do hospital sem nenhuma luz, para ficar bem escuro à noite. Com o efeito de abrir a estrutura, a luz de fora não entra à noite; só a lanterna ilumina. Sombras ficam. Entra nesta versão.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 144,
+      "titulo": "Bots de PvP no modo dev",
+      "descricao": "No modo de desenvolvimento, colocar bots na partida para testar o PvP. O bot entra como jogador com kit sorteado, saqueia, luta contra infectados, atira, se cobre, cura, foge, reanima a dupla, extrai de barco e deixa o corpo para revistar. Fora do placar e sem perfil. Etapa 1 (lutar e morrer) primeiro; entra nesta versão se ficar pronta a tempo. Ligado ao #108.",
+      "item": "Bots de PvP no modo dev: No modo de desenvolvimento, colocar bots na partida para testar o PvP. O bot entra como jogador com kit sorteado, saqueia, luta contra infectados, atira, se cobre, cura, foge, reanima a dupla, extrai de barco e deixa o corpo para revistar. Fora do placar e sem perfil. Etapa 1 (lutar e morrer) primeiro; entra nesta versão se ficar pronta a tempo. Ligado ao #108.",
       "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
