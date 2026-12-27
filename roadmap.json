@@ -1,6 +1,6 @@
 {
   "jogo": "Collapse",
-  "atualizado_em": "2026-12-26T19:45:49-03:00",
+  "atualizado_em": "2026-12-26T23:24:01-03:00",
   "itens": [
     {
       "id": 1,
@@ -1052,6 +1052,87 @@
       "descricao": "Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "item": "Matar os pacientes ainda deitados nas camas: Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.",
       "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 118,
+      "titulo": "Móveis do hospital com saque (gavetas e portas abrem)",
+      "descricao": "O hospital tinha muitos móveis que não davam para revistar. Agora 1.105 móveis de guardar (armários, gavetas, arquivos, criados-mudos, carrinhos e outros, 15 tipos) têm saque, e em 13 tipos a gaveta, porta ou tampa abre na hora de revistar. O total de itens do hospital ficou igual, só espalhado em mais lugares. Provado sozinho e online. 26/12: já está na versão 2026.12.26-1846, no itch e no servidor.",
+      "item": "Móveis do hospital com saque (gavetas e portas abrem): O hospital tinha muitos móveis que não davam para revistar. Agora 1.105 móveis de guardar (armários, gavetas, arquivos, criados-mudos, carrinhos e outros, 15 tipos) têm saque, e em 13 tipos a gaveta, porta ou tampa abre na hora de revistar. O total de itens do hospital ficou igual, só espalhado em mais lugares. Provado sozinho e online. 26/12: já está na versão 2026.12.26-1846, no itch e no servidor.",
+      "status": "corrigido_falta_testar",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 119,
+      "titulo": "Hospital cheio de inimigos e fuga mais difícil",
+      "descricao": "O hospital está praticamente vazio; deveria ter muitos inimigos acordados lá dentro, além dos que dormem nas camas. A fuga também está fácil: poucas ondas e muito espaçadas. Fazer: mais inimigos andando pelos andares, ondas maiores e mais seguidas na fuga, e o Operador com drone de energia dentro do hospital (item 125).",
+      "item": "Hospital cheio de inimigos e fuga mais difícil: O hospital está praticamente vazio; deveria ter muitos inimigos acordados lá dentro, além dos que dormem nas camas. A fuga também está fácil: poucas ondas e muito espaçadas. Fazer: mais inimigos andando pelos andares, ondas maiores e mais seguidas na fuga, e o Operador com drone de energia dentro do hospital (item 125).",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 120,
+      "titulo": "Ponte norte do hospital: dá para cair na água",
+      "descricao": "Na ponte norte perto do hospital o jogador consegue cair na água. Fechar as beiradas com colisão justa, sem travar o personagem.",
+      "item": "Ponte norte do hospital: dá para cair na água: Na ponte norte perto do hospital o jogador consegue cair na água. Fechar as beiradas com colisão justa, sem travar o personagem.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 121,
+      "titulo": "Perceber a troca de andar ao subir a escada",
+      "descricao": "Ao subir a escada do hospital não parece que trocou de andar, parece um defeito. Fazer uma mudança clara: transição suave da câmera, o andar de baixo se apagando, placa de latão com o número do andar, minimapa trocando de planta e um som.",
+      "item": "Perceber a troca de andar ao subir a escada: Ao subir a escada do hospital não parece que trocou de andar, parece um defeito. Fazer uma mudança clara: transição suave da câmera, o andar de baixo se apagando, placa de latão com o número do andar, minimapa trocando de planta e um som.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 122,
+      "titulo": "Nomes das salas no mapa e no minimapa",
+      "descricao": "O mapa (tecla M) deveria mostrar o nome das salas do hospital na legenda, e o minimapa também deveria indicar a sala onde o jogador está.",
+      "item": "Nomes das salas no mapa e no minimapa: O mapa (tecla M) deveria mostrar o nome das salas do hospital na legenda, e o minimapa também deveria indicar a sala onde o jogador está.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 123,
+      "titulo": "Local da missão só aparece com o mapa da Lena",
+      "descricao": "Apertando M já aparece onde fica o objetivo da missão, e isso tira o valor do mapa que a Dra. Lena entrega. O local da missão só deve aparecer para quem tem o mapa da Lena.",
+      "item": "Local da missão só aparece com o mapa da Lena: Apertando M já aparece onde fica o objetivo da missão, e isso tira o valor do mapa que a Dra. Lena entrega. O local da missão só deve aparecer para quem tem o mapa da Lena.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 124,
+      "titulo": "Salas trancadas com cartão de acesso no hospital",
+      "descricao": "Algumas salas, como o depósito, ficam trancadas e abrem com um cartão de acesso que pode cair dentro do próprio hospital. Lá dentro, chance maior de itens mais raros.",
+      "item": "Salas trancadas com cartão de acesso no hospital: Algumas salas, como o depósito, ficam trancadas e abrem com um cartão de acesso que pode cair dentro do próprio hospital. Lá dentro, chance maior de itens mais raros.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 125,
+      "titulo": "Operador com drone de energia (variante para a Ala 42)",
+      "descricao": "Trazer o inimigo do drone para o hospital, mas com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua com o drone de míssil. Já feito: o drone carrega 0,7 s antes de cada rajada de 3 raios (dá para desviar andando de lado), cada raio tira 8 de vida, e abatido o drone cai e o Operador saca a pistola. Provado sozinho no essencial. Falta: prova dentro do hospital, prova online e vídeo.",
+      "item": "Operador com drone de energia (variante para a Ala 42): Trazer o inimigo do drone para o hospital, mas com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua com o drone de míssil. Já feito: o drone carrega 0,7 s antes de cada rajada de 3 raios (dá para desviar andando de lado), cada raio tira 8 de vida, e abatido o drone cai e o Operador saca a pistola. Provado sozinho no essencial. Falta: prova dentro do hospital, prova online e vídeo.",
+      "status": "em_andamento",
+      "nivel": "",
+      "pedido_por": "Henrique"
+    },
+    {
+      "id": 126,
+      "titulo": "Personagem nova montada em partes (mulher steampunk)",
+      "descricao": "Testar o método de montar personagem em partes separadas, com uma mulher marcante para jogar. Três desenhos prontos (ruiva de trança, platinada de óculos de aviador, rabo de cavalo preto com manopla). Falta escolher um; depois vêm as partes em 3D, a montagem e a prova no jogo.",
+      "item": "Personagem nova montada em partes (mulher steampunk): Testar o método de montar personagem em partes separadas, com uma mulher marcante para jogar. Três desenhos prontos (ruiva de trança, platinada de óculos de aviador, rabo de cavalo preto com manopla). Falta escolher um; depois vêm as partes em 3D, a montagem e a prova no jogo.",
+      "status": "em_andamento",
       "nivel": "",
       "pedido_por": "Henrique"
     }

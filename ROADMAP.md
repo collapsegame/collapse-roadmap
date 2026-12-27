@@ -1,6 +1,6 @@
 # Roadmap do Collapse
 
-Atualizado em 2026-12-26T19:45:49-03:00. Total de itens: 117.
+Atualizado em 2026-12-26T23:24:01-03:00. Total de itens: 126.
 
 ## A fazer: mais urgente (0)
 
@@ -21,10 +21,18 @@ Atualizado em 2026-12-26T19:45:49-03:00. Total de itens: 117.
 - **#54 Guia ou traçado no minimapa.** Ver se cria um sisteminha de guia no minimapa, porque às vezes existe uma marcação e fica confuso. Talvez criar um traçado.
 - **#55 Mais inimigos com funções únicas.** Criar mais inimigos com funcionalidades únicas.
 
-## Em andamento (0)
+## Em andamento (8)
 
+- **#119 Hospital cheio de inimigos e fuga mais difícil.** O hospital está praticamente vazio; deveria ter muitos inimigos acordados lá dentro, além dos que dormem nas camas. A fuga também está fácil: poucas ondas e muito espaçadas. Fazer: mais inimigos andando pelos andares, ondas maiores e mais seguidas na fuga, e o Operador com drone de energia dentro do hospital (item 125).
+- **#120 Ponte norte do hospital: dá para cair na água.** Na ponte norte perto do hospital o jogador consegue cair na água. Fechar as beiradas com colisão justa, sem travar o personagem.
+- **#121 Perceber a troca de andar ao subir a escada.** Ao subir a escada do hospital não parece que trocou de andar, parece um defeito. Fazer uma mudança clara: transição suave da câmera, o andar de baixo se apagando, placa de latão com o número do andar, minimapa trocando de planta e um som.
+- **#122 Nomes das salas no mapa e no minimapa.** O mapa (tecla M) deveria mostrar o nome das salas do hospital na legenda, e o minimapa também deveria indicar a sala onde o jogador está.
+- **#123 Local da missão só aparece com o mapa da Lena.** Apertando M já aparece onde fica o objetivo da missão, e isso tira o valor do mapa que a Dra. Lena entrega. O local da missão só deve aparecer para quem tem o mapa da Lena.
+- **#124 Salas trancadas com cartão de acesso no hospital.** Algumas salas, como o depósito, ficam trancadas e abrem com um cartão de acesso que pode cair dentro do próprio hospital. Lá dentro, chance maior de itens mais raros.
+- **#125 Operador com drone de energia (variante para a Ala 42).** Trazer o inimigo do drone para o hospital, mas com o drone atirando munição de energia em vez de míssil. O Galpão Oeste continua com o drone de míssil. Já feito: o drone carrega 0,7 s antes de cada rajada de 3 raios (dá para desviar andando de lado), cada raio tira 8 de vida, e abatido o drone cai e o Operador saca a pistola. Provado sozinho no essencial. Falta: prova dentro do hospital, prova online e vídeo.
+- **#126 Personagem nova montada em partes (mulher steampunk).** Testar o método de montar personagem em partes separadas, com uma mulher marcante para jogar. Três desenhos prontos (ruiva de trança, platinada de óculos de aviador, rabo de cavalo preto com manopla). Falta escolher um; depois vêm as partes em 3D, a montagem e a prova no jogo.
 
-## Corrigido, falta testar mais a fundo (93)
+## Corrigido, falta testar mais a fundo (94)
 
 - **#1 Tiro bate no teto no casarão (1º andar).** Verificar por que, quando você entra num casarão e está no primeiro andar, o tiro bate no teto, atirando puxando a mira ou não.
 - **#2 Início de partida na party.** Regra do dono (24/12): na base do refúgio, o líder da party escolhe o destino. Aparece um aviso na tela dos outros jogadores para aceitarem, dizendo que estão prontos. Quem aceita vai para o destino que o líder escolheu; quem está longe do barco é teletransportado direto para lá. Quem não aceita fica para trás. Dentro da expedição, tudo continua igual a hoje. Feito em 24/12: só o líder zarpa; os outros recebem a placa "<líder> chamou a party" com MEU EQUIPAMENTO, KIT GRATUITO ou FICAR NA BASE. Provado com dois jogos e servidor de teste: aceitar, recusar e longe do barco (32 m, chegou no mesmo ponto). Falta testar com 3 ou 4 jogadores.
@@ -119,6 +127,7 @@ Atualizado em 2026-12-26T19:45:49-03:00. Total de itens: 117.
 - **#115 Som ao pegar item raro.** Antes, só tocava som quando o item raro aparecia no saque; pegar nunca teve som. Agora pegar um item épico ou lendário toca um som curto, diferente para cada raridade: do chão, do saque (corpo, armário, baú, pegar tudo) e do prêmio de missão, sozinho e em grupo. Provado sozinho e online; falta o dono ouvir no jogo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.
 - **#116 Marquise do hospital tapa a visão.** A marquise do Pronto Socorro e a parede da frente do hospital tapavam o personagem. Agora a marquise some com o jogador embaixo ou atrás dela, e a parede do lado da câmera corta como nas casas, sem mostrar outros andares. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.
 - **#117 Matar os pacientes ainda deitados nas camas.** Os pacientes deitados levam tiro, dão o tranco e morrem ali na maca, com animação própria, sem levantar. Morto na cama, vira corpo normal: dá para revistar, não levanta quando os outros acordam e o abate é de quem matou. Só o paciente dono da cama deita nela. Provado sozinho e em grupo. 26/12: já está na versão 2026.12.26-1512, no itch e no servidor.
+- **#118 Móveis do hospital com saque (gavetas e portas abrem).** O hospital tinha muitos móveis que não davam para revistar. Agora 1.105 móveis de guardar (armários, gavetas, arquivos, criados-mudos, carrinhos e outros, 15 tipos) têm saque, e em 13 tipos a gaveta, porta ou tampa abre na hora de revistar. O total de itens do hospital ficou igual, só espalhado em mais lugares. Provado sozinho e online. 26/12: já está na versão 2026.12.26-1846, no itch e no servidor.
 
 ## Concluído (14)
 
